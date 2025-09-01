@@ -60,7 +60,7 @@ Coding
     * [Intro to python fundamentals](https://www.khanacademy.org/computing/intro-to-python-fundamentals)
 
 
-## Tips, Tricks and Other Stuff
+# Tips, Tricks and Other Stuff
 IMeasureU IMUs
 * [IMeasureU-IMUs](https://wiki.auckland.ac.nz/display/ABI/IMeasureU-IMUs)
 
@@ -86,7 +86,13 @@ Writing
 * [Word Quirks and Formatting Tips](https://wiki.auckland.ac.nz/display/ABI/Word+Quirks+and+Formatting+Tips)
 * [Grammar: Tenses](https://wiki.auckland.ac.nz/display/ABI/Grammar%3A+Tenses)
 
-## Useful Links
+# MMG Open Repositories and Demos:
+* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
+* [Gias3](https://github.com/musculoskeletal/gias3)
+# Other Repo
+* [libmotioncapture for interfacing with mocap systems](https://github.com/IMRCLab/libmotioncapture)
+
+# Useful Links
 * [Opensim](http://opensim.stanford.edu/)
 * [Linear Transformations](http://www.euclideanspace.com/maths/geometry/transform/index.htm)
 * [Transformations using Quaternions](http://www.euclideanspace.com/maths/algebra/realNormedAlgebra/quaternions/transforms/index.htm)
@@ -96,8 +102,4 @@ Writing
 * [ROS](https://www.ros.org/)
 * [Arduino](https://www.arduino.cc/reference/en/)
 * [Markdown - basic-syntax](https://www.markdownguide.org/basic-syntax/)
-## MMG Open Repositories and Demos:
-* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
-* [Gias3](https://github.com/musculoskeletal/gias3)
-## Other Repo
-* [libmotioncapture for interfacing with mocap systems](https://github.com/IMRCLab/libmotioncapture)
+
