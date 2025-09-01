@@ -10,7 +10,7 @@ Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland
 * [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
 * [Gias3](https://github.com/musculoskeletal/gias3)
 
-# Walkthroughs
+# Walkthroughs and Useful Information
 Ethics
 * [HDEC](https://research-hub.auckland.ac.nz/manage-ethics-and-regulatory-obligations/research-involving-human-participants/health-and-disability-research)
 * [Human-Ethics UoA](https://www.auckland.ac.nz/en/research/about-our-research/human-ethics.html)
