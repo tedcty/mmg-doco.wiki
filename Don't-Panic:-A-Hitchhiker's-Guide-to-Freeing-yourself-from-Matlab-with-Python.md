@@ -1,6 +1,37 @@
 **Time is an illusion. Lunchtime doubly so.**
 # Overview
 Whether or not you are using Matlab you are still coding so why not use python, its Free! Python is an interpreter language that have high level abstractions to make coding easy, well, easier and if you coming from Matlab, most of the scripting skill you already have is translatable. This wiki space is dedicated to making Python coding easy with resources and link to resources that you will/may need to write awesome python programs.
+
+# Python and its modules
+For coding in python like matlab you will need (the bare minimum):
+
+1. Python (of course), preferably Python 3.6 or above. Python 2.7 will no longer be supported by the developers.
+2. Numpy
+3. Scipy
+4. Matplotlib
+5. pandas 
+6. A text editor i.e. notepad++ or an IDE i.e. pycharm or vscode
+
+To make things easier, the following software packages will help manage and develop your scripts/programs:
+
+1. Anaconda Distribution
+    Anaconda is an open-source distribution of python, that provides and manages the commonly used packages for data science and machine learning so you don't have to.
+
+    Currently (In 2025), we recommend python 3.12, because it is the most compatible version across different OS especially for Ubuntu 24.04 LT.
+    You can install the latest anaconda and
+
+    In 2019, we recommend python 3.6, because it is the most compatible version across different OS especially for Ubuntu 18.04 LT.
+
+    To install the latest python 3.6 using anaconda, download Anaconda3-5.2.0 from https://repo.anaconda.com/archive/.
+Otherwise if compatibility is not important to you then the default Anaconda3 Distribution will do (https://www.anaconda.com/distribution/).
+
+    Other version of pythons:
+
+    To install the latest python 3.7.9 using anaconda, download [Anaconda3-2020.02-Windows-x86_64.exe](https://repo.anaconda.com/archive/Anaconda3-2020.02-Windows-x86_64.exe) from https://repo.anaconda.com/archive/.
+
+2. Integrated development environment (IDE): pycharm IDE community addition (Recommended) or vscode. This is to make your coding life easier.
+
+
 # Setting Up Your Python Environment
 The easiest way to setup Python is to install Anaconda and keeping the options as default. Once it is installed you can check the installing by either opening command prompt or anaconda prompt. Then in the window type: python or py and it should show the python scripting interface.
 ![Conda](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Annotation%202019-06-07%20141720.png)
