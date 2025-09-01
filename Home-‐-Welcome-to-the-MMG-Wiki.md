@@ -1,0 +1,95 @@
+A place for general information and location of online resources to help new students and researchers in the field of neuro-Musculoskeletal Modelling.
+
+This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home).
+
+Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) will require a login.
+
+# Walkthroughs
+Ethics
+* [HDEC](https://research-hub.auckland.ac.nz/manage-ethics-and-regulatory-obligations/research-involving-human-participants/health-and-disability-research)
+* [Human-Ethics UoA](https://www.auckland.ac.nz/en/research/about-our-research/human-ethics.html)
+
+Specialised Computers
+
+* Mimics Computer
+    * [Segmentation Using Mimics](https://wiki.auckland.ac.nz/display/ABI/Segmentation+Using+Mimics)
+* Nexus Computer
+    * [Post-Processing Using VICON Nexus](https://wiki.auckland.ac.nz/display/ABI/Post-Processing+Using+VICON+Nexus)
+    * [Optical Mocap Workflow For VICON](https://wiki.auckland.ac.nz/display/ABI/Optical+Mocap+Workflow+For+VICON)
+    * [Using IMeasureU IMUs with Nexus](https://wiki.auckland.ac.nz/display/ABI/Using+IMeasureU+IMUs+with+Nexus)
+
+Mocap
+* [Basic Mocap Protocols](https://wiki.auckland.ac.nz/display/ABI/Basic+Mocap+Protocols)
+* [Optical Mocap Workflow For VICON](https://wiki.auckland.ac.nz/display/ABI/Optical+Mocap+Workflow+For+VICON)
+* Optical Mocap Workflow For Optitrack
+    * Workflow for using IMeasureU IMUs
+    * [Setting up Origin Pulsars by VICON to be used with Nexus](https://wiki.auckland.ac.nz/display/ABI/Setting+up+Origin+Pulsars+by+VICON+to+be+used+with+Nexus)
+
+Opensim
+* [General Guide to OpenSim Models](https://simtk-confluence.stanford.edu/display/OpenSim/OpenSim+Models)
+* [Opensim 4.x API](https://simtk.org/api_docs/opensim/api_docs/index.html)
+* [Opensim's gait2392 Model](https://simtk-confluence.stanford.edu:8443/display/OpenSim/Gait+2392+and+2354+Models)
+* [Common Scripting Commands](https://simtk-confluence.stanford.edu/display/OpenSim/Common+Scripting+Commands)
+* [IK using Opensim GUI](https://simtk-confluence.stanford.edu/display/OpenSim/Getting+Started+with+Inverse+Kinematics)
+* [Setting up Opensim Python SDK to use in your project](https://wiki.auckland.ac.nz/display/ABI/Opensim+4+and+Python+3)
+
+MAP Client (Python 2)
+* [Installing and Setting Map Client - The python 2.7 apocalypse edition](https://wiki.auckland.ac.nz/display/ABI/Installing+and+Setting+Map+Client+-+The+python+2.7+apocalypse+edition)
+* [MAP Client](https://map-client-fai-workshop.readthedocs.io/en/latest/workflow-osimgen.html): [addition info](https://map-client-fai-workshop.readthedocs.io/en/latest/)
+* [MAP Client: Opensim Workflow](https://map-client-fai-workshop.readthedocs.io/en/latest/workflow-osimgen.html)
+
+Shape Modelling using Gias (Geometry Image-Analysis Statistics)
+* Gias2 (Depreciated, please use Gias3)
+    * https://gias2-shape-modelling-tutorial.readthedocs.io/en/latest/gias2.html
+* Gias 3
+    * [Setting Up - the easy-ish way](https://wiki.auckland.ac.nz/display/ABI/How+to+setup+gias3)
+    * [Repository](https://github.com/musculoskeletal/gias3)
+    * [General Workflow](https://wiki.auckland.ac.nz/display/ABI/Shape+Modelling+Using+Gias3) (Shape modelling tutorial using Gias3)
+
+Coding
+* [Why use an IDE](https://www.codecademy.com/articles/what-is-an-ide#:~:text=An%20IDE%2C%20or%20Integrated%20Development,%2C%20building%20executables%2C%20and%20debugging.)
+* [Don't Panic: A Hitchhiker's Guide to Freeing yourself from Matlab with Python](https://wiki.auckland.ac.nz/display/ABI/Don%27t+Panic%3A+A+Hitchhiker%27s+Guide+to+Freeing+yourself+from+Matlab+with+Python)
+* [Dont Panic! A hitchhikers guide to backing up your code](https://wiki.auckland.ac.nz/display/ABI/Don%27t+Panic%3A+A+hitchhiker%27s+guide+to+backing+up+your+code)
+* [Using branching in your repository](https://www.atlassian.com/git/tutorials/using-branches)
+* [Code Testing](https://wiki.auckland.ac.nz/display/ABI/Code+Testing)
+* [Building simple firmware with Arduino](https://www.arduino.cc/en/Tutorial/HomePage)
+* [String Formatting for Python](https://pyformat.info/)
+* Courses to help your learning:
+    * [COMPSCI 101](https://courseoutline.auckland.ac.nz/dco/course/COMPSCI/101/1203)
+    * [CS50 - Introduction to Computer Science](https://pll.harvard.edu/course/cs50-introduction-computer-science)
+    * [Intro to python fundamentals](https://www.khanacademy.org/computing/intro-to-python-fundamentals)
+
+
+## Tips, Tricks and Other Stuff
+IMeasureU IMUs
+* [IMeasureU-IMUs](https://wiki.auckland.ac.nz/display/ABI/IMeasureU-IMUs)
+Common Terms
+* [Glossary](https://wiki.auckland.ac.nz/display/ABI/Glossary)
+FEM/BEM - General theory of FE for biomechanics
+* [FEM/BEM NOTES](https://wiki.auckland.ac.nz/pages/viewpage.action?pageId=158145467)
+Linux
+* [how-to-use-linux-screen](https://linuxize.com/post/how-to-use-linux-screen/) - for running detachable session
+Mocap/EMG
+* [Cannot read TRC file from Nexus - Don't Panic:  the Mokka to the rescue] (https://wiki.auckland.ac.nz/pages/viewpage.action?pageId=198246907)
+Opensim SSM scaler - MAP Client (Python 2)
+* [Setup troubleshooting](https://wiki.auckland.ac.nz/display/ABI/Map+Client+-+Setup+troubleshooting)
+CMISS (Very old)
+*  [Using Perl in CMISS](https://wiki.auckland.ac.nz/display/ABI/Using+Perl+in+CMISS)
+Writing
+* [Word Quirks and Formatting Tips](https://wiki.auckland.ac.nz/display/ABI/Word+Quirks+and+Formatting+Tips)
+* [Grammar: Tenses](https://wiki.auckland.ac.nz/display/ABI/Grammar%3A+Tenses)
+## Useful Links
+* [Opensim](http://opensim.stanford.edu/)
+* [Linear Transformations](http://www.euclideanspace.com/maths/geometry/transform/index.htm)
+* [Transformations using Quaternions](http://www.euclideanspace.com/maths/algebra/realNormedAlgebra/quaternions/transforms/index.htm)
+* [Mendeley](https://www.mendeley.com/?interaction_required=true)
+* [String Formatting for Python](https://pyformat.info/)
+* [Dragonfly-messaging](https://dragonflymessaging.org/)
+* [ROS](https://www.ros.org/)
+* [Arduino](https://www.arduino.cc/reference/en/)
+* [Markdown - basic-syntax](https://www.markdownguide.org/basic-syntax/)
+## MMG Open Repositories and Demos:
+* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
+* [Gias3](https://github.com/musculoskeletal/gias3)
+## Other Repo
+* [libmotioncapture for interfacing with mocap systems](https://github.com/IMRCLab/libmotioncapture)
