@@ -5,7 +5,7 @@ Whether or not you are using Matlab you are still coding so why not use python, 
 # Python and its modules
 For coding in python like matlab you will need (the bare minimum):
 
-1. Python (of course), preferably Python 3.6 or above. Python 2.7 will no longer be supported by the developers.
+1. Python (of course), preferably Python 3.10 or above. Python 2.7 will no longer be supported by the developers.
 2. Numpy
 3. Scipy
 4. Matplotlib
