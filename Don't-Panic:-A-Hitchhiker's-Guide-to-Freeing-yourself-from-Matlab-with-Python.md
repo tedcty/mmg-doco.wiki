@@ -18,7 +18,9 @@ To make things easier, the following software packages will help manage and deve
     Anaconda is an open-source distribution of python, that provides and manages the commonly used packages for data science and machine learning so you don't have to.
 
     Currently (In 2025), we recommend python 3.12, because it is the most compatible version across different OS especially for Ubuntu 24.04 LT.
-    You can install the latest anaconda and
+    You can install the latest anaconda and create a Python 3.12 environment using conda. 
+
+    i.e. ```conda create -n test_env python=3.12```
 
     In 2019, we recommend python 3.6, because it is the most compatible version across different OS especially for Ubuntu 18.04 LT.
 
@@ -53,3 +55,14 @@ There is two options here, to simplify things we will just add an existing inter
 
 Then you are done and have python ready to go.
 
+# Differences Between Matlab and Python
+There are a lot of differences between Matlab and Python beside the fact that Python is free. The following is a list of differences you need to be aware of when switch from Matlab to Python.
+
+1. Python indexing starts at Zero
+2. Python uses square brackets [ ] instead of ( ) to for indexing arrays
+3. To perform matrix and array operation you need to import the numpy module in python
+4. There are other data structures in Python like dictionary
+5. You don't need to put a semi-colon at the end of your statement in Python
+6. In Python, white-space matters. Python use these white-spaces to define the scope of your code. Matlab use the "end" key word i.e. in the end of loops while Python does not.
+
+Python have functions and methods. Functions are similar to Matlab functions, the way they work is the same, the way it is call is the the same but the way they are defined is a bit different.
