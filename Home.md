@@ -87,7 +87,7 @@ Writing
 * [Word Quirks and Formatting Tips](https://wiki.auckland.ac.nz/display/ABI/Word+Quirks+and+Formatting+Tips)
 * [Grammar: Tenses](https://wiki.auckland.ac.nz/display/ABI/Grammar%3A+Tenses)
 
-# MMG Open Repositories and Demos:
+# MMG Open Repositories:
 * [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
 * [Gias3](https://github.com/musculoskeletal/gias3)
 # Other Repo
