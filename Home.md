@@ -24,7 +24,6 @@ Mocap
 * [Basic Mocap Protocols](https://wiki.auckland.ac.nz/display/ABI/Basic+Mocap+Protocols)
 * [Optical Mocap Workflow For VICON](https://wiki.auckland.ac.nz/display/ABI/Optical+Mocap+Workflow+For+VICON)
 * Optical Mocap Workflow For Optitrack
-    * Workflow for using IMeasureU IMUs
     * [Setting up Origin Pulsars by VICON to be used with Nexus](https://wiki.auckland.ac.nz/display/ABI/Setting+up+Origin+Pulsars+by+VICON+to+be+used+with+Nexus)
 
 Opensim
