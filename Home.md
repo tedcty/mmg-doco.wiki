@@ -6,6 +6,10 @@ This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](
 
 Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) will require a login.
 
+# MMG Open Repositories
+* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
+* [Gias3](https://github.com/musculoskeletal/gias3)
+
 # Walkthroughs
 Ethics
 * [HDEC](https://research-hub.auckland.ac.nz/manage-ethics-and-regulatory-obligations/research-involving-human-participants/health-and-disability-research)
@@ -87,10 +91,8 @@ Writing
 * [Word Quirks and Formatting Tips](https://wiki.auckland.ac.nz/display/ABI/Word+Quirks+and+Formatting+Tips)
 * [Grammar: Tenses](https://wiki.auckland.ac.nz/display/ABI/Grammar%3A+Tenses)
 
-# MMG Open Repositories:
-* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
-* [Gias3](https://github.com/musculoskeletal/gias3)
-# Other Repo
+
+# Other Useful Repositories
 * [libmotioncapture for interfacing with mocap systems](https://github.com/IMRCLab/libmotioncapture)
 
 # Useful Links
