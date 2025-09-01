@@ -63,21 +63,29 @@ Coding
 ## Tips, Tricks and Other Stuff
 IMeasureU IMUs
 * [IMeasureU-IMUs](https://wiki.auckland.ac.nz/display/ABI/IMeasureU-IMUs)
+
 Common Terms
 * [Glossary](https://wiki.auckland.ac.nz/display/ABI/Glossary)
+
 FEM/BEM - General theory of FE for biomechanics
 * [FEM/BEM NOTES](https://wiki.auckland.ac.nz/pages/viewpage.action?pageId=158145467)
+
 Linux
 * [how-to-use-linux-screen](https://linuxize.com/post/how-to-use-linux-screen/) - for running detachable session
+
 Mocap/EMG
-* [Cannot read TRC file from Nexus - Don't Panic:  the Mokka to the rescue] (https://wiki.auckland.ac.nz/pages/viewpage.action?pageId=198246907)
+* [Cannot read TRC file from Nexus - Don't Panic:  the Mokka to the rescue](https://wiki.auckland.ac.nz/pages/viewpage.action?pageId=198246907)
+
 Opensim SSM scaler - MAP Client (Python 2)
 * [Setup troubleshooting](https://wiki.auckland.ac.nz/display/ABI/Map+Client+-+Setup+troubleshooting)
+
 CMISS (Very old)
 *  [Using Perl in CMISS](https://wiki.auckland.ac.nz/display/ABI/Using+Perl+in+CMISS)
+
 Writing
 * [Word Quirks and Formatting Tips](https://wiki.auckland.ac.nz/display/ABI/Word+Quirks+and+Formatting+Tips)
 * [Grammar: Tenses](https://wiki.auckland.ac.nz/display/ABI/Grammar%3A+Tenses)
+
 ## Useful Links
 * [Opensim](http://opensim.stanford.edu/)
 * [Linear Transformations](http://www.euclideanspace.com/maths/geometry/transform/index.htm)
