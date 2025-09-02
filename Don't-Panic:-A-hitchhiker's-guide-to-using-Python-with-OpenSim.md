@@ -101,6 +101,10 @@ if __name__ == "__main__":
 
 ## Running IK using C3D file.
 
+There are two ways: one long way (add some lines of code to the script above), and the short way (let ptb handle everything).
+
+
+### The long way
 ```Python
 from opensim import InverseKinematicsTool
 from ptb.util.data import TRC
@@ -144,7 +148,7 @@ if __name__ == "__main__":
 
 ```
 
-or you can just run this:
+### The short way
 
 ```Python
 from ptb.util.gait.analysis import IK
