@@ -1,4 +1,4 @@
-> **So long and thank you for the fish.**
+> **For a moment, nothing happened. Then, after a second or so, nothing continued to happen.**
 
 # Introduction
 
