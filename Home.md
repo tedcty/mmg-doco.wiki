@@ -2,7 +2,7 @@
 
 A place for general information and location of online resources to help new students and researchers in the field of Neuro-Musculoskeletal Modelling for Musculoskeletal Modelling Group.
 
-Also home of the Don't Panic series of coding tip and tricks.
+Also home of the _**Don't Panic**_ series of coding tip and tricks.
 
 This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home).
 
