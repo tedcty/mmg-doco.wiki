@@ -12,7 +12,7 @@ The easiest way to install the API is to install it via conda. If you are using 
 > We recommend to install all the packages through one first and only use the other if the package is not available.
 > <br>
 > <br>
-> i.e. install all packages using conda, since opensim is only available in conda. 
+> i.e. install all packages you can using conda first, since opensim is only available in conda. 
 >
 > <br>
 
