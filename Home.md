@@ -8,7 +8,7 @@ This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](
 
 Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) on the UoA wiki and will require a UoA login.
 
-**Contributors:** Ted Yeung, Isabella Murrell, Homayoon Zarshenas, Thorben Pauli.
+**Contributors:** Ted Yeung, Isabella Murrell, Homayoon Zarshenas, Thorben Pauli, Duncan Bakke, Sebastian Weaver.
 
 # MMG Open Repositories
 * [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main) - This is a repository containing useful tools and development of useful tools for analysing, processing and modelling in mostly python (but also matlab)
