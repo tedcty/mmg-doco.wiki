@@ -12,7 +12,7 @@ Also home of the _**Don't Panic!**_ series of coding tip and tricks.
 <br>
 <br>
 
-_This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home)._
+_This is a public mirror of the MMG wiki space on the UoA managed wiki: [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home)._
 
 _Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) on the UoA wiki and will require a UoA login._
 
