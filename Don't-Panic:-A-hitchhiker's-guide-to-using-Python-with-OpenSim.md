@@ -130,7 +130,7 @@ if __name__ == "__main__":
 
     #############################
 
-    model = "gait2392.osim"                  # the model file you want to process
+    model = "gait2392.osim"                  # the model file (path) you want to process
 
     ik = InverseKinematicsTool(template)     # loading the tool
     ik.set_marker_file("{0}{1}.trc".format(wkdir, trc_name))
@@ -166,7 +166,7 @@ if __name__ == "__main__":
 
     trial_c3d = "{0}{1}".format(wkdir, "Walking.c3d")    # the c3d file you want to process
 
-    model = "{0}{1}".format(wkdir, "gait2392.osim")      # the model file you want to process
+    model = "{0}{1}".format(wkdir, "gait2392.osim")      # the model file (path) you want to process
     IK.run_from_c3d(wkdir, trial_c3d, template, model)
 
 ```
