@@ -72,6 +72,9 @@ Coding
 
 
 # Tips, Tricks and Other Stuff
+Reference Manager
+* We recommend using [zotero](https://www.zotero.org/) due to its ability to be used with google docs and google drive. Other reference managers will lose is backend scripts when saving to cloud storage like google drive. This means reference managers like Mendeley will lose its ability to edit the references once it get save in google drive.
+
 IMeasureU IMUs
 * [IMeasureU-IMUs](https://wiki.auckland.ac.nz/display/ABI/IMeasureU-IMUs)
 
@@ -105,6 +108,7 @@ Writing
 * [Opensim](http://opensim.stanford.edu/)
 * [Linear Transformations](http://www.euclideanspace.com/maths/geometry/transform/index.htm)
 * [Transformations using Quaternions](http://www.euclideanspace.com/maths/algebra/realNormedAlgebra/quaternions/transforms/index.htm)
+* [zotero](https://www.zotero.org/)
 * [Mendeley](https://www.mendeley.com/?interaction_required=true)
 * [String Formatting for Python](https://pyformat.info/)
 * [Dragonfly-messaging](https://dragonflymessaging.org/)
