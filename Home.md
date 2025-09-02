@@ -11,7 +11,7 @@ Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland
 <br>
 <br>
 
-**Contributors:** Ted Yeung, Isabella Murrell, Homayoon Zarshenas, Thorben Pauli, Duncan Bakke, Sebastian Weaver.
+**Contributors:** Ted Yeung, Duncan Bakke, Isabella Murrell, Homayoon Zarshenas, Thorben Pauli, Sebastian Weaver.
 
 <br>
 <br>
