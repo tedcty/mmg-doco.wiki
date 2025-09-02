@@ -11,8 +11,8 @@ Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland
 **Contributors:** Ted Yeung, Isabella Murrell, Homayoon Zarshenas, Thorben Pauli.
 
 # MMG Open Repositories
-* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
-* [Gias3](https://github.com/musculoskeletal/gias3)
+* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main) - This is a repository containing useful tools and development of useful tools for analysing, processing and modelling in mostly python (but also matlab)
+* [Gias3](https://github.com/musculoskeletal/gias3) - A Python library for tools used in musculoskeletal modelling. Includes tools for parametric meshing, registration, image analysis, and statistical shape modelling.
 
 # Walkthroughs and Useful Information
 Ethics
