@@ -22,7 +22,7 @@ For the tip and trick you will need the ultimate Answer to life, the universe an
 >
 > <br>
 
-As always we recommend you setup an new Python environment. If you don't know how to do this, don't panic. Tutorial on how to do this can be found [here](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python)
+As always we recommend you setup an new Python environment. If you don't know how to do this, don't panic. Tutorial on how to do this can be found [here](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python).
 
 ## Dependencies
 
@@ -74,6 +74,58 @@ python -m pip install gias3.io
 python -m pip install gias3.visualisation
 python -m pip install gias3.applications
 python -m pip install gias3.examples
+```
+
+## Installing PTB
+You will need to download the lastest version [here](https://github.com/tedcty/ptb/tree/main/python_lib/ptb_src/dist) and install the wheel (*.whl).
+
+For example:
+
+```Bash
+python -m pip install ptb_beta-0.3.7-py3-none-any.whl
+```
+
+Or you can copy this code and save it as install.py and run it:
+
+```Python
+import os
+import importlib.util
+import sys
+
+if __name__ == '__main__':
+    os.system("conda install -y conda-forge::tsfresh")
+    wget_spec = importlib.util.find_spec("wget")
+    found = wget_spec is not None
+    if not os.path.exists('./resources/wheels/ptb/'):
+        os.makedirs('./resources/wheels/ptb/')
+    file_path = './resources/wheels/ptb/latest.txt'
+    if not found:
+        os.system('python -m pip install wget')
+    wget = importlib.import_module('wget')
+    spam_spec = importlib.util.find_spec("wget")
+    found = spam_spec is not None
+    if found:
+        print("\nwget Installed and Available continue installation")
+    else:
+        print("\nDone .... Please Rerun Script to continue!")
+        sys.exit(0)
+    url = 'https://raw.githubusercontent.com/tedcty/ptb/refs/heads/main/python_lib/ptb_src/dist/latest.txt'
+    if os.path.exists(file_path):
+        os.remove(file_path)
+    wget.download(url, file_path)
+
+    os.listdir('./resources/wheels/ptb/')
+    if os.path.exists(file_path):
+        with open(file_path) as f:
+            version = f.read()
+        print(version)
+
+    latest_ptb = 'https://github.com/tedcty/ptb/raw/refs/heads/main/python_lib/ptb_src/dist/{0}'.format(version)
+    os.system('python -m pip install {0}'.format(latest_ptb))
+```
+
+```Bash
+python install.py
 ```
 
 # Using GIAS in the command prompt/ terminal
