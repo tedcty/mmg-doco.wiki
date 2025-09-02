@@ -114,6 +114,8 @@ if __name__ == "__main__":
     wkdir = "./data/"                        # your working dir where your trc files are
     template = "walking_IK_setup.xml"        # you can obtain this from the opensim gui by opening the IK tool and 
                                              # saving the IK configuration
+    
+    ##### New lines of code #####
 
     trial_c3d = "Walking.c3d"                # the c3d file you want to process
 
@@ -125,6 +127,8 @@ if __name__ == "__main__":
     if not os.path.exists(wkdir):
             os.makedirs(wkdir)
     trc.write("{0}{1}.trc".format(wkdir, trc_name))
+
+    #############################
 
     model = "gait2392.osim"                  # the model file you want to process
 
