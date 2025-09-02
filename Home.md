@@ -57,10 +57,10 @@ Shape Modelling using Gias (Geometry Image-Analysis Statistics)
 
 Coding
 * [Why use an IDE](https://www.codecademy.com/articles/what-is-an-ide#:~:text=An%20IDE%2C%20or%20Integrated%20Development,%2C%20building%20executables%2C%20and%20debugging.)
-* [Don't Panic: A Hitchhiker's Guide to Freeing yourself from Matlab with Python](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python)
+* [Don't Panic! A Hitchhiker's Guide to Freeing yourself from Matlab with Python](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python)
 * [Dont Panic! A hitchhikers guide to backing up your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-backing-up-your-code)
-* [Don't Panic: A hitchhiker's guide to debugging your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-debugging-your-code)
-* [Don't Panic: A hitchhiker's guide to testing your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-testing-your-code)
+* [Don't Panic! A hitchhiker's guide to debugging your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-debugging-your-code)
+* [Don't Panic! A hitchhiker's guide to testing your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-testing-your-code)
 * [Using branching in your repository](https://www.atlassian.com/git/tutorials/using-branches)
 * [Code Testing](https://wiki.auckland.ac.nz/display/ABI/Code+Testing)
 * [Building simple firmware with Arduino](https://www.arduino.cc/en/Tutorial/HomePage)
