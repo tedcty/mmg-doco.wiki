@@ -2,6 +2,11 @@
 
 # Overview
 
+> [!NOTE]
+> **Bugs:**
+> gias-trainpcashapemodel - visualisation might still hangs but works without visualisation
+> gias-pcreg - visualisation might not work but works without visualisation
+
 # Requirements
 For the tip and trick you will need the ultimate Answer to life, the universe and everything. If don't know the answer, maybe the ultimate question question? Well, ... No. OK then may the following will help:
 
@@ -44,7 +49,7 @@ Before continuing you need to install Mayavi
 conda install -y mayavi
 ```
 
-If you need OpenSim install Opensim next
+If you need OpenSim, you will need to install Opensim next. 
 
 ```Bash
 conda install -y -c opensim-org opensim
