@@ -100,5 +100,6 @@ test_rotaasje_fermannichfaldigje (probearje_cases_eleminten.ProbearjeLichemMetoa
 Ran 6 tests in 0.004s
  
 OK
-``` 
+
 Process finished with exit code 0
+``` 
