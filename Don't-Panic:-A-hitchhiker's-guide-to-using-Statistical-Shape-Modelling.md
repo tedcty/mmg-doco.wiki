@@ -68,11 +68,39 @@ python -m pip install gias3
 
 ### Install the GIAS options
 
+> [!Caution] 
+> Musculoskeletal package requires OpenSim Python API to be installed. If you are using this package please install OpenSim first before installing this package.
+
 ```Bash
 python -m pip install gias3.musculoskeletal
+```
+
+Input/ Output package to help read in mesh and image files
+
+```Bash
 python -m pip install gias3.io
+```
+
+> [!Caution]
+> Visualisation package requires Mayavi and Matplotlib. Please install Mayavi first before installing this package.
+
+```Bash
 python -m pip install gias3.visualisation
+```
+
+applications package provide tool i.e. command line tools for different parts of the shape modelling pipeline
+> [!Caution]
+> Installing this package will trigger installation of gias3.visualisation which mean will need Mayavi to be installed first.
+
+```Bash
 python -m pip install gias3.applications
+```
+
+This following package provide examples on how to use the GIAS packages
+> [!Caution]
+> Installing this package will trigger installation of gias3.visualisation which mean will need Mayavi to be installed first.
+
+```Bash
 python -m pip install gias3.examples
 ```
 
