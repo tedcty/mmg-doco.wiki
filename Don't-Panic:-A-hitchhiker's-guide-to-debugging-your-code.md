@@ -23,7 +23,7 @@ There are a few ways the fix this problem.
 
 # Reference/ pointer Error
 ## The problem
-Copying a varible for editing but it also changes the orginal varible. This is a debug that can be a bit hard to pin down. But the general issues the copy only copied the memory reference pointer and not the object or value held by the varible.
+Copying a variable for editing but it also changes the orginal variable. This is a debug that can be a bit hard to pin down. But the general issues the copy only copied the memory reference pointer and not the object or value held by the variable.
 
 ## The solution
 When copying the variable use the copy's deepcopy function.
