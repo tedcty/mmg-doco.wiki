@@ -4,7 +4,7 @@ A place for general information and location of online resources to help new stu
 
 This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home).
 
-Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) will require a login.
+Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) on the UoA wiki and will require a UoA login.
 
 # MMG Open Repositories
 * [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main)
