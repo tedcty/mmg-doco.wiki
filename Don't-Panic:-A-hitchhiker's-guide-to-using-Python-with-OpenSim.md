@@ -16,7 +16,7 @@ The easiest way to install the API is to install it via conda. If you are using 
 >
 > <br>
 
-It is always a good practise to create a new environment just in case. Currently opensim support up to Python 3.12.
+It is always a good practise to create a new environment just in case. Currently, opensim support up to Python 3.12.
 
 ```Bash
 conda create -n osim_env python=3.12
