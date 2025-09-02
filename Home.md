@@ -22,7 +22,7 @@ _Some links that points to [Musculoskeletal Modelling Home](https://wiki.aucklan
 
 # Don't Panic!
 * [Don't Panic! A Hitchhiker's Guide to Freeing yourself from Matlab with Python](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python)
-* [Dont Panic! A hitchhikers guide to backing up your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-backing-up-your-code)
+* [Don't Panic! A hitchhikers guide to backing up your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-backing-up-your-code)
 * [Don't Panic! A hitchhiker's guide to debugging your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-debugging-your-code)
 * [Don't Panic! A hitchhiker's guide to testing your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-testing-your-code)
 
