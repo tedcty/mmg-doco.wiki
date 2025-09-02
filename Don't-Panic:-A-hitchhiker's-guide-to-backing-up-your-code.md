@@ -60,3 +60,6 @@ A quick guide can be found here: [quickstart](https://docs.github.com/en/reposit
 To get the repository to your computer, you will have to clone it.
 
 When you first setup Sourcetree it will ask you to login to your Bitbucket account and clone a repository from that account. Detail information can be found [here](https://confluence.atlassian.com/get-started-with-sourcetree/install-and-set-up-sourcetree-847359043.html) for bitbucket and [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) for github.
+
+# References
+1. Albert Einstein (1905). Zur Elektrodynamik bewegter Körper. (German) [On the electrodynamics of moving bodies]. Annalen der Physik, 322(10), pp. 891–921. 
