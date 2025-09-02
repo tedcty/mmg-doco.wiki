@@ -79,7 +79,7 @@ Coding
 
 # Tips, Tricks and Other Stuff
 Reference Manager
-* We recommend using [zotero](https://www.zotero.org/) due to its ability to be used with google docs and google drive. Other reference managers will lose is backend scripts when saving to cloud storage like google drive. This means reference managers like Mendeley will lose its ability to edit the references once it get saved in google drive.
+* We recommend using [zotero](https://www.zotero.org/) due to its ability to be used with google docs and google drive. Other reference managers will lose is backend scripts when saving to cloud storage like google drive. For example, Mendeley will lose its ability to edit the references once it get saved in google drive.
 
 IMeasureU IMUs
 * [IMeasureU-IMUs](https://wiki.auckland.ac.nz/display/ABI/IMeasureU-IMUs)
