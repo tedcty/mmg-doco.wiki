@@ -17,7 +17,7 @@ _This is a public mirror of the MMG wiki space on the UoA managed wiki: [Musculo
 _Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) on the UoA wiki and will require a UoA login._
 
 # MMG Open Repositories
-* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main) - This is a repository containing useful tools and development of useful tools for analysing, processing and modelling in mostly python (but also matlab)
+* [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main) - This is a repository containing useful tools and development of useful tools for analysing, processing mocap data and modelling in mostly python (but also matlab)
 * [Gias3](https://github.com/musculoskeletal/gias3) - A Python library for tools used in musculoskeletal modelling. Includes tools for parametric meshing, registration, image analysis, and statistical shape modelling.
 
 # Don't Panic!
