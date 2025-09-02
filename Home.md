@@ -19,11 +19,11 @@ Ethics
 * [HDEC](https://research-hub.auckland.ac.nz/manage-ethics-and-regulatory-obligations/research-involving-human-participants/health-and-disability-research)
 * [Human-Ethics UoA](https://www.auckland.ac.nz/en/research/about-our-research/human-ethics.html)
 
-Specialised Computers
+Specialised Software
 
-* Mimics Computer
+* Mimics
     * [Segmentation Using Mimics](https://wiki.auckland.ac.nz/display/ABI/Segmentation+Using+Mimics)
-* Nexus Computer
+* Nexus
     * [Post-Processing Using VICON Nexus](https://wiki.auckland.ac.nz/display/ABI/Post-Processing+Using+VICON+Nexus)
     * [Optical Mocap Workflow For VICON](https://wiki.auckland.ac.nz/display/ABI/Optical+Mocap+Workflow+For+VICON)
     * [Using IMeasureU IMUs with Nexus](https://wiki.auckland.ac.nz/display/ABI/Using+IMeasureU+IMUs+with+Nexus)
