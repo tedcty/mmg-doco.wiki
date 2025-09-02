@@ -4,10 +4,6 @@ A place for general information and location of online resources to help new stu
 
 Also home of the _**Don't Panic**_ series of coding tip and tricks.
 
-This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home).
-
-Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) on the UoA wiki and will require a UoA login.
-
 <br>
 <br>
 
@@ -15,6 +11,10 @@ Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland
 
 <br>
 <br>
+
+_This is a public mirror of the old MMG wiki on [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home)._
+
+_Some links that points to [Musculoskeletal Modelling Home](https://wiki.auckland.ac.nz/display/ABI/Musculoskeletal+Modelling+Home) on the UoA wiki and will require a UoA login._
 
 # MMG Open Repositories
 * [MMG Python Toolbox](https://github.com/tedcty/ptb/tree/main) - This is a repository containing useful tools and development of useful tools for analysing, processing and modelling in mostly python (but also matlab)
