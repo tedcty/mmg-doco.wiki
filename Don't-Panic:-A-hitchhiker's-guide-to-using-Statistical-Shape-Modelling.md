@@ -1,7 +1,7 @@
 > “The Ultimate Answer to Life, The Universe and Everything is ....."
 
 # Overview
-GIAS is friend not food, wait wrong movie. The following is a guide to setting up GIAS and example on how to use it for statistical shape modelling. 
+GIAS is friend not food, wait wrong movie. The following is a guide to setting up GIAS and example on how to use it for statistical shape modelling. This could be useful if you find yourself making spaghetti instead of a SSM.
 
 > [!NOTE]
 > <br>
@@ -172,3 +172,20 @@ There are four key commands:
 2. gias-rigidreg: Rigid-body registration to align all fitted meshes to the reference mesh using ICP
 3. gias-trainpcashapemodel: Perform principal components analysis on the aligned meshes to calculate the mean mesh and principal components of shape variation (PCs).
 4. gias-pcreg: Performs a fit of the shape model to the target (point cloud or mesh) using the PCs
+
+## The first step: the unspoken one
+The very very first step before you do anything else is to remesh your surface meshes. You will need to decide on the number of nodes (vertices) you want your mesh to have. Some people will tell you to choose a template made from the list of mesh you already have but you will need to go one step further in order to have your meshes fitting properly especially if you have a large size range.
+
+We recomment you choose a mesh around the lower quartile in terms of volume. Then remesh the mesh with a target edge lenght. For example for large bone we generally used 2 mmm. Once you chosen and remesh your template mesh. You can then move on to gias3 suggested first step.
+
+## Hol'up a minute: the other unspoke step
+Gias3's first step tell you to fit your mesh but if you do that you will find yourself having artifacts and you don't know where it came from. We suggest you do a alignment first. One way is to manually do it but if you have hundred of meshes, that can be life sucking. Another approach is to calculate the principle axis of the mesh (assuming the mesh have clearly definable axis). Then align the axis of the different meshes together. Once you have done that you can use iterative closes point to fine tune the alignment to your template mesh.
+
+After doing all of that, you can now continue with the first step of Gias3.
+
+## Ok the now the first step
+
+
+
+
+ 
