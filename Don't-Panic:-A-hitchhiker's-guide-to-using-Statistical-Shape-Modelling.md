@@ -263,6 +263,7 @@ In the command above
 ```
 > [!Caution]
 > Do not use this option
+> <br>
 >    -v: turns on 3D visualisation of the meshes and principal components (mayavi must be working for this to work).
 
 Run gias-trainpcashapemodel --help to see the full list of commandline arguments.
