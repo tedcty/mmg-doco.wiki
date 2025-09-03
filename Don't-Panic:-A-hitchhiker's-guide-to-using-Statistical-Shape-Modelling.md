@@ -1,10 +1,14 @@
 > “The Ultimate Answer to Life, The Universe and Everything is ....."
 
 # Overview
+GIAS is friend not food, wait wrong movie. The following is a guide to setting up GIAS and example on how to use it for statistical shape modelling. 
 
 > [!NOTE]
+> <br>
 > **Bugs:**
+> <br>
 > gias-trainpcashapemodel - visualisation might still hangs but works without visualisation
+> <br>
 > gias-pcreg - visualisation might not work but works without visualisation
 
 # Requirements
@@ -59,6 +63,7 @@ Now you are ready to install Gias3
 
 ## Installing GIAS3
 
+> []
 First install a specify pydicom verson otherwise Gias3 will not work properly
 
 ```Bash
@@ -73,7 +78,7 @@ python -m pip install gias3
 
 ### Install the GIAS options
 
-> [!Caution] 
+> [!IMPORTANT] 
 > Musculoskeletal package requires OpenSim Python API to be installed. If you are using this package please install OpenSim first before installing this package.
 
 ```Bash
@@ -86,7 +91,7 @@ Input/ Output package to help read in mesh and image files
 python -m pip install gias3.io
 ```
 
-> [!Caution]
+> [!IMPORTANT]
 > Visualisation package requires Mayavi and Matplotlib. Please install Mayavi first before installing this package.
 
 ```Bash
@@ -94,7 +99,7 @@ python -m pip install gias3.visualisation
 ```
 
 applications package provide tool i.e. command line tools for different parts of the shape modelling pipeline
-> [!Caution]
+> [!IMPORTANT]
 > Installing this package will trigger installation of gias3.visualisation which mean will need Mayavi to be installed first.
 
 ```Bash
@@ -102,7 +107,7 @@ python -m pip install gias3.applications
 ```
 
 This following package provide examples on how to use the GIAS packages
-> [!Caution]
+> [!IMPORTANT]
 > Installing this package will trigger installation of gias3.visualisation which mean will need Mayavi to be installed first.
 
 ```Bash
@@ -161,4 +166,9 @@ if __name__ == '__main__':
 python install.py
 ```
 
-# Using GIAS in the command prompt/ terminal
+# Shape Modelling using GIAS in the command prompt/ terminal
+There are four key commands:
+1. gias-rbfreg: Non-rigid registration of a reference mesh to all training meshes using RBF
+2. gias-rigidreg: Rigid-body registration to align all fitted meshes to the reference mesh using ICP
+3. gias-trainpcashapemodel: Perform principal components analysis on the aligned meshes to calculate the mean mesh and principal components of shape variation (PCs).
+4. gias-pcreg: Performs a fit of the shape model to the target (point cloud or mesh) using the PCs
