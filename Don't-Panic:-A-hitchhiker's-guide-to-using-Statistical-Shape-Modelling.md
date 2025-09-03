@@ -168,10 +168,10 @@ python install.py
 
 # Shape Modelling using GIAS in the command prompt/ terminal
 There are four key commands:
-1. gias-rbfreg: Non-rigid registration of a reference mesh to all training meshes using RBF
-2. gias-rigidreg: Rigid-body registration to align all fitted meshes to the reference mesh using ICP
-3. gias-trainpcashapemodel: Perform principal components analysis on the aligned meshes to calculate the mean mesh and principal components of shape variation (PCs).
-4. gias-pcreg: Performs a fit of the shape model to the target (point cloud or mesh) using the PCs
+1. **gias-rbfreg**: Non-rigid registration of a reference mesh to all training meshes using RBF
+2. **gias-rigidreg**: Rigid-body registration to align all fitted meshes to the reference mesh using ICP
+3. **gias-trainpcashapemodel**: Perform principal components analysis on the aligned meshes to calculate the mean mesh and principal components of shape variation (PCs).
+4. **gias-pcreg**: Performs a fit of the shape model to the target (point cloud or mesh) using the PCs
 
 ## The first step: the unspoken one
 The very very first step before you do anything else is to remesh your surface meshes. You will need to decide on the number of nodes (vertices) you want your mesh to have. Some people will tell you to choose a template made from the list of mesh you already have but you will need to go one step further in order to have your meshes fitting properly especially if you have a large size range.
@@ -246,12 +246,24 @@ gias-trainpcashapemodel pca_list.txt -n 9 -r 0 1 2 -o shape_model/femur --plot_p
 
 In the command above
 
+```
     pca_input.txt: defines the file containing the list of aligned meshes to process
+```
+```
     -n 9: tells the application to calculates the first 9 principal components using an [incremental PCA method](http://scikit-learn.org/stable/auto_examples/decomposition/plot_incremental_pca.html). If we leave this argument out, the application will attempt to calculate all principal components, which may result in memory errors if the number of features is greater than ~10,000. In our example of 10 training meshes, there are only 9 principal components.
+```
+```
     -r 0 1 2: tells the application to reconstructs meshes at +2 and -2 standard deviations along the first 3 principal components (number starts at 0).
+```
+```
     -o shape_model/femur: defines the output file name. Reconstructed meshes will have this as the first part of their filenames.
+```
+```
     --plot_pcs 9: tells the application to display plots of the variance explained by each of the first 9 principal components and the spread of our shapes in shape space. Make sure the number given here is equal or less than the number of principal components to calculate.
-    -v: turns on 3D visualisation of the meshes and principal components (mayavi must be working for this to work).
+```
+> [!Caution]
+> Do not use this option
+>    -v: turns on 3D visualisation of the meshes and principal components (mayavi must be working for this to work).
 
 Run gias-trainpcashapemodel --help to see the full list of commandline arguments.
 
