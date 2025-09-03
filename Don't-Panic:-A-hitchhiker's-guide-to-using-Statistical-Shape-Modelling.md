@@ -183,8 +183,29 @@ Gias3's first step tell you to fit your mesh but if you do that you will find yo
 
 After doing all of that, you can now continue with the first step of Gias3.
 
-## Ok the now the first step
+## Ok the now the first step or is it third: Mesh fitting
+The first step of the workflow is to non-rigidly register or fit one of our segmentations to the other segmentations, thereby representing all our segmentations by correspondent meshes. 
 
+For this we use the commant gias-rbfreg. It uses radial basis functions to perform registrations between clouds of non-correspondent points.
+
+> [!NOTE] 
+> Your segmentations MUST be in units of millimetres. The default registration parameters are tuned to work for bone-sized objects digitised in mm.
+
+We run:
+
+```Bash
+gias-rbfreg -b rbfreg_list.txt -d fitted_meshes --outext .ply
+```
+
+Let’s look at each argument of the command above:
+
+    -b rbfreg_list.txt: invokes batch mode for gias-rbfreg and gives it the list of meshes to morph. gias-rbfreg will use the FIRST mesh in the list as the reference to morph to all other meshes in the list. Note that gias-rbfreg can be used in non-batch mode to register one mesh to another.
+    -d fitted_meshes: defines the directory fitted meshes will be written into. “_rbfreg” will be appended to the end of the input file names.
+    --outext .ply: defines the output file format. In this case, we define fitted meshes to be in the PLY format.
+
+You can add -v to the command to view each registered mesh (if Mayavi is installed). You will have to close the pop-up window for the application to continue to the next mesh. Run gias-rbfreg --help to see the full list of commandline arguments.
+
+As the application runs, you will see output .ply mesh files appear in the data/fitted_meshes folder.
 
 
 
