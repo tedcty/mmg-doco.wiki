@@ -280,10 +280,10 @@ Tells the application to display plots of the variance explained by each of the 
 
 Run 
 ```Bash
-gias-trainpcashapemodel --help t
+gias-trainpcashapemodel --help
 ```
 
-o see the full list of commandline arguments.
+to see the full list of commandline arguments.
 
 As the application runs, you will see the mean and reconstructed meshes appear in the shape_models folder. There is also the femur.pc.npz file which contains the principal component vectors and scores. This file can be loaded using numpy.load.
 
@@ -295,9 +295,39 @@ One common use of a shape model is non-rigid registration or shape reconstructio
 
 In this step we will perform registration to incomplete data by morphing the mean mesh according to the principal components we just calculated. The registration is an optimisation of the translation, rotation, and the PC scores used to deform the mean mesh so that we minimise the distance between the target surface and the deformed mesh mesh. We run:
 
+```Bash
 gias-pcreg shape_model/femur_mean.ply shape_model/femur.pc.npz 0 1 2 3 4 ts -a -m 0.1 -v -t segmentations_partial/2008_1526_l_partial.ply -o segmentations_partial/2008_1526_l_recon.ply
+```
 
-In the command above: - shape_model/femur_mean.ply: is the file path of the mean mesh. - shape_model/femur.pc.npz: is the file path of the principal components - 0 1 2 3 4: are the principal components we will use to deform the mean mesh - ts: defines the way registration error is calculated as the distance between each target point and its closest source (mean mesh) point. - -a: turns on the option to automatically perform a rigid-body registration before shape model registration. If you have already aligned your target mesh to the mean mesh, then leave this option out of the command. - -m 0.1: defines the weighting on the mahalanobis penalty term. The higher this weighting, the closer the registered mesh will be to the mean, at the cost of accuracy. - -v: turns on visualisation so we can see the registration results. - -t segmentations_partial/2008_1526_l_partial.ply: is the file path of the partial segmentation we would like to register to. - -o segmentations_partial/2008_1526_l_pcreg.ply: is the file path of the output registered mesh.
+In the command above: 
+```
+- shape_model/femur_mean.ply: is the file path of the mean mesh. 
+```
+```
+- shape_model/femur.pc.npz: is the file path of the principal components - 0 1 2 3 4: are the principal components we will use to deform the mean mesh 
+```
+```
+- ts: defines the way registration error is calculated as the distance between each target point and its closest source (mean mesh) point. 
+```
+```
+-a: turns on the option to automatically perform a rigid-body registration before shape model registration. If you have already aligned your target mesh to the mean mesh, then leave this option out of the command. 
+```
+```
+-m 0.1: defines the weighting on the mahalanobis penalty term. The higher this weighting, the closer the registered mesh will be to the mean, at the cost of accuracy. 
+```
+```
+-t segmentations_partial/2008_1526_l_partial.ply: is the file path of the partial segmentation we would like to register to. 
+```
+```
+-o segmentations_partial/2008_1526_l_pcreg.ply: is the file path of the output registered mesh.
+```
+
+> [!Caution]
+> Do not use this option
+> <br>
+> -v: turns on visualisation so we can see the registration results. 
+
+
 
 As the application runs, you will see some results printed in the command prompt. “initial rms distance” and “final rms distance” are the root-mean-squared distances between the target surface and the mean surface before and after shape model registration.
 
