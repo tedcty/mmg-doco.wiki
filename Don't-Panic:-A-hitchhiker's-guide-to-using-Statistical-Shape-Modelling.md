@@ -231,7 +231,9 @@ As the application runs, you will see output .ply mesh files appear in the data/
 
 The second step of the workflow is to rigidly align the fitted meshes to remove rotational and translational variations. We run:
 
+```Bash
 gias-rigidreg corr_r -b rigidreg_list.txt -d aligned_meshes --outext .ply
+```
 
 The argument corr_r tells gias-rigidreg to use the correspondent rigid registration mode. If we want to normalise size as well, we can use corr_rs to apply scaling during alignment. As is step 1, the other arguments define the list of meshes to process, the output directory, and the output file format. “_rigidreg” will be appended to the end of input filenames.
 
@@ -267,14 +269,21 @@ Tells the application to reconstructs meshes at +2 and -2 standard deviations al
 Defines the output file name. Reconstructed meshes will have this as the first part of their filenames.
 
 ```Bash
-    --plot_pcs 9: tells the application to display plots of the variance explained by each of the first 9 principal components and the spread of our shapes in shape space. Make sure the number given here is equal or less than the number of principal components to calculate.
+    --plot_pcs 9
 ```
+Tells the application to display plots of the variance explained by each of the first 9 principal components and the spread of our shapes in shape space. Make sure the number given here is equal or less than the number of principal components to calculate.
+
 > [!Caution]
 > Do not use this option
 > <br>
 >    -v: turns on 3D visualisation of the meshes and principal components (mayavi must be working for this to work).
 
-Run gias-trainpcashapemodel --help to see the full list of commandline arguments.
+Run 
+```Bash
+gias-trainpcashapemodel --help t
+```
+
+o see the full list of commandline arguments.
 
 As the application runs, you will see the mean and reconstructed meshes appear in the shape_models folder. There is also the femur.pc.npz file which contains the principal component vectors and scores. This file can be loaded using numpy.load.
 
