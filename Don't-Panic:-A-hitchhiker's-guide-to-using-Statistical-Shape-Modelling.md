@@ -246,19 +246,27 @@ gias-trainpcashapemodel pca_list.txt -n 9 -r 0 1 2 -o shape_model/femur --plot_p
 
 In the command above
 
+```Bash
+    pca_input.txt
 ```
-    pca_input.txt: defines the file containing the list of aligned meshes to process
+Defines the file containing the list of aligned meshes to process.
+
+```Bash
+    -n 9
 ```
+Tells the application to calculates the first 9 principal components using an [incremental PCA method](http://scikit-learn.org/stable/auto_examples/decomposition/plot_incremental_pca.html). If we leave this argument out, the application will attempt to calculate all principal components, which may result in memory errors if the number of features is greater than ~10,000. In our example of 10 training meshes, there are only 9 principal components.
+
+```Bash
+    -r 0 1 2
 ```
-    -n 9: tells the application to calculates the first 9 principal components using an [incremental PCA method](http://scikit-learn.org/stable/auto_examples/decomposition/plot_incremental_pca.html). If we leave this argument out, the application will attempt to calculate all principal components, which may result in memory errors if the number of features is greater than ~10,000. In our example of 10 training meshes, there are only 9 principal components.
+Tells the application to reconstructs meshes at +2 and -2 standard deviations along the first 3 principal components (number starts at 0).
+
+```Bash
+    -o shape_model/femur
 ```
-```
-    -r 0 1 2: tells the application to reconstructs meshes at +2 and -2 standard deviations along the first 3 principal components (number starts at 0).
-```
-```
-    -o shape_model/femur: defines the output file name. Reconstructed meshes will have this as the first part of their filenames.
-```
-```
+Defines the output file name. Reconstructed meshes will have this as the first part of their filenames.
+
+```Bash
     --plot_pcs 9: tells the application to display plots of the variance explained by each of the first 9 principal components and the spread of our shapes in shape space. Make sure the number given here is equal or less than the number of principal components to calculate.
 ```
 > [!Caution]
