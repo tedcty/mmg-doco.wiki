@@ -89,8 +89,7 @@ Now you are ready to install Gias3
 
 ## Installing GIAS3
 
-> []
-First install a specify pydicom verson otherwise Gias3 will not work properly
+First, install a specific Pydicom versio;n otherwise Gias3 will not work properly
 
 ```Bash
 python -m pip install pydicom==2.4.4
@@ -329,17 +328,38 @@ gias-pcreg shape_model/femur_mean.ply shape_model/femur.pc.npz 0 1 2 3 4 ts -a -
 
 In the command above: 
 ```
-- shape_model/femur_mean.ply: is the file path of the mean mesh. 
+- shape_model/femur_mean.ply
 ```
+
+Defines the file path to the mean mesh. 
+<br>
+<br>
 ```
-- shape_model/femur.pc.npz: is the file path of the principal components - 0 1 2 3 4: are the principal components we will use to deform the mean mesh 
+- shape_model/femur.pc.npz
 ```
+
+Define the file path to the principal components
+<br>
+<br>
 ```
-- ts: defines the way registration error is calculated as the distance between each target point and its closest source (mean mesh) point. 
+- 0 1 2 3 4
 ```
+They are the principal components we will use to deform the mean mesh
+<br>
+<br>
 ```
--a: turns on the option to automatically perform a rigid-body registration before shape model registration. If you have already aligned your target mesh to the mean mesh, then leave this option out of the command. 
+- ts
 ```
+Defines the way registration error is calculated as the distance between each target point and its closest source (mean mesh) point. 
+<br>
+<br>
+```
+-a
+```
+Turns on the option to automatically perform a rigid-body registration before shape model registration. If you have already aligned your target mesh to the mean mesh, then leave this option out of the command. 
+<br>
+<br>
+
 ```
 -m 0.1: defines the weighting on the mahalanobis penalty term. The higher this weighting, the closer the registered mesh will be to the mean, at the cost of accuracy. 
 ```
@@ -353,7 +373,7 @@ In the command above:
 > [!Caution]
 > Do not use this option
 > <br>
-> -v: turns on visualisation so we can see the registration results. 
+> -v: turns on visualisation and it will break.
 
 
 
