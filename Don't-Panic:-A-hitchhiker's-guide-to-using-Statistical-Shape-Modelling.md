@@ -73,7 +73,7 @@ Then very important you need to install the requirements for Mayavi
 conda install -y PySide6 vtk
 ```
 
-Before continuing you need to install Mayavi
+Before continuing, you need to install Mayavi
 
 ```Bash
 conda install -y mayavi
@@ -116,8 +116,10 @@ Input/ Output package to help read in mesh and image files
 python -m pip install gias3.io
 ```
 
-> [!IMPORTANT]
+> [!Warning]
 > Visualisation package requires Mayavi and Matplotlib. Please install Mayavi first before installing this package.
+> Also, this package does not fully work; the 3D visualiser is broken for Qt6 and older version of Qt5 have compatibily issues.
+> Regardless, this package will need to be installed for gias.applications and gias.examples.
 
 ```Bash
 python -m pip install gias3.visualisation
@@ -361,14 +363,21 @@ Turns on the option to automatically perform a rigid-body registration before sh
 <br>
 
 ```
--m 0.1: defines the weighting on the mahalanobis penalty term. The higher this weighting, the closer the registered mesh will be to the mean, at the cost of accuracy. 
+-m 0.1
 ```
+Defines the weighting on the Mahalanobis penalty term. The higher this weighting, the closer the registered mesh will be to the mean, at the cost of accuracy. 
+<br>
+<br>
 ```
--t segmentations_partial/2008_1526_l_partial.ply: is the file path of the partial segmentation we would like to register to. 
+-t segmentations_partial/2008_1526_l_partial.ply 
 ```
+Defines the file path to the segmentation we would like to register to.
+<br>
+<br>
 ```
--o segmentations_partial/2008_1526_l_pcreg.ply: is the file path of the output registered mesh.
+-o segmentations_partial/2008_1526_l_pcreg.ply
 ```
+Define the file path to the output registered mesh.
 
 > [!Caution]
 > Do not use this option
