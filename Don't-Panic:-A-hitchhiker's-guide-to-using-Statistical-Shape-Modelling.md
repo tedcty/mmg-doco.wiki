@@ -41,9 +41,14 @@ Install Miniconda or Anaconda from here: [anaconda.com](https://www.anaconda.com
 Open up Anaconda Prompt
 ![Prompt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-05%20151831.png)
 
-Then type in the following commands:
+Type in the following commands:
 ```Bash
 conda create -n gias_env python=3.12
+```
+
+Then activate the new environment:
+```Bash
+conda activate gias_env
 ```
 
 ## Dependencies
