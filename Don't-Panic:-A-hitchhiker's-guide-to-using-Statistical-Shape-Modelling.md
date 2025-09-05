@@ -35,7 +35,7 @@ As always, we recommend you set up a new Python environment. If you don't know h
 
 **TL;DR**
 
-Install Miniconda or Anaconda from here: [anaconda.com](https://www.anaconda.com/download)
+Download Miniconda or Anaconda from here: [anaconda.com](https://www.anaconda.com/download) and install it to your computer.
 
 
 Open up Anaconda Prompt
