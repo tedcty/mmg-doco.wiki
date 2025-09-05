@@ -51,6 +51,12 @@ Then activate the new environment:
 conda activate gias_env
 ```
 
+The following section will take you through the steps to GIAS and ptb for shape modelling. If you don't want to do that, you can download and run [install_all_requirements.py](https://github.com/tedcty/mmg-doco/blob/main/Scripts/install/install_all_requirements.py) in your Python environment.
+
+```Bash
+python install_all_requirements.py
+```
+
 ## Dependencies
 
 If you need tsfresh you need to install it first:
