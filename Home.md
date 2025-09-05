@@ -21,11 +21,12 @@ _Some links that points to [Musculoskeletal Modelling Home](https://wiki.aucklan
 * [Gias3](https://github.com/musculoskeletal/gias3) - A Python library for tools used in musculoskeletal modelling. Includes tools for parametric meshing, registration, image analysis, and statistical shape modelling.
 
 # Don't Panic!
-* [Don't Panic! A Hitchhiker's Guide to Freeing yourself from Matlab with Python](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python)
-* [Don't Panic! A hitchhikers guide to backing up your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-backing-up-your-code)
+* [Don't Panic! A Hitchhiker's Guide to Freeing Yourself from Matlab with Python](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python)
+* [Don't Panic! A Hitchhiker's Guide to Backing Up Your Code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-backing-up-your-code)
 * [Don't Panic! A hitchhiker's guide to debugging your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-debugging-your-code)
 * [Don't Panic! A hitchhiker's guide to testing your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-testing-your-code)
 * [Don't Panic! A hitchhiker's guide to using Python with OpenSim](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-using-Python-with-OpenSim)
+[Don't-Panic! A-hitchhiker's-guide-to-using-Statistical-Shape-Modelling](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-using-Statistical-Shape-Modelling)
 
 # Walkthroughs and Useful Information
 Ethics
