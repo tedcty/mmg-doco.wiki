@@ -31,7 +31,20 @@ For the tip and trick you will need the ultimate Answer to life, the universe an
 >
 > <br>
 
-As always we recommend you setup an new Python environment. If you don't know how to do this, don't panic. Tutorial on how to do this can be found [here](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python).
+As always, we recommend you set up a new Python environment. If you don't know how to do this, don't panic. A tutorial on how to do this can be found [here](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python).
+
+TL;DR
+
+Install Miniconda or Anaconda from here: [anaconda.com](https://www.anaconda.com/download)
+
+
+Open up Anaconda Prompt
+![Prompt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-05%20151831.png)
+
+Then type in the following commands:
+```Bash
+conda create -n gias_env python=3.12
+```
 
 ## Dependencies
 
