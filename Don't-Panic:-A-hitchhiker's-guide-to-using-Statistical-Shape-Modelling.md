@@ -33,26 +33,28 @@ For the tip and trick you will need the ultimate Answer to life, the universe an
 
 As always, we recommend you set up a new Python environment. If you don't know how to do this, don't panic. A tutorial on how to do this can be found [here](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python).
 
-**TL;DR**
-
-Download Miniconda or Anaconda from here: [anaconda.com](https://www.anaconda.com/download) and install it to your computer.
-
-
-Open up Anaconda Prompt
-![Prompt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-05%20151831.png)
-
-Type in the following commands:
-```Bash
-conda create -n gias_env python=3.12
-```
-
-Then activate the new environment:
-```Bash
-conda activate gias_env
-```
+> [!TIP]
+> **TL;DR**
+> <br>
+> Download Miniconda or Anaconda from here: [anaconda.com](https://www.anaconda.com/download) and install it to your computer.
+> <br>
+> <br>
+> Open up Anaconda Prompt
+> ![Prompt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-05%20151831.png)
+> <br>
+> Type in the following commands to create a new environment:
+> ```Bash
+> conda create -n gias_env python=3.12
+> ```
+>
+> 
+> Activate your environment: gias_env
+> ```Bash
+> conda activate gias_env
+> ```
 
 The following section will take you through the steps to GIAS and ptb for shape modelling. If you don't want to do that, you can download and run [install_all_requirements.py](https://github.com/tedcty/mmg-doco/blob/main/Scripts/install/install_all_requirements.py) in your Python environment.
-
+<br>
 ```Bash
 python install_all_requirements.py
 ```
