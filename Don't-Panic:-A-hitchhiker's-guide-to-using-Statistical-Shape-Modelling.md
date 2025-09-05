@@ -39,7 +39,7 @@ Install Miniconda or Anaconda from here: [anaconda.com](https://www.anaconda.com
 
 
 Open up Anaconda Prompt
-![Prompt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-05%20151831.png)
+![Prompt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-05%20151831.png | width:400)
 
 Type in the following commands:
 ```Bash
