@@ -194,6 +194,8 @@ There are four key commands:
 ## The first step: the unspoken one
 The very very first step before you do anything else is to remesh your surface meshes. You will need to decide on the number of nodes (vertices) you want your mesh to have. Some people will tell you to choose a template made from the list of mesh you already have but you will need to go one step further in order to have your meshes fitting properly especially if you have a large size range.
 
+You can use [MeshLab](https://www.meshlab.net/) or [pymeshlab](https://pymeshlab.readthedocs.io/en/latest/) for this step (pymeshlab should be installed when you install ptb).
+
 We recomment you choose a mesh around the lower quartile in terms of volume. Then remesh the mesh with a target edge lenght. For example for large bone we generally used 2 mmm. Once you chosen and remesh your template mesh. You can then move on to gias3 suggested first step.
 
 ## Hol'up a minute: the other unspoke step
