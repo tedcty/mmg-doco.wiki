@@ -50,10 +50,10 @@ We have a pre-defined group for walking gait.
 The squiggle in this case is the EMG signal. Electromyography, or EMG, is a method of measuring the neuro-control of the muscles. These signals are typically used to aid in estimating the level of muscle activity. However, measuring and using these signals are ... what is the most diplomatic way to say this ... difficult. But hopefully the next few sections will make it ... well ... a little bit more doable. 
 
 ## Asking yourself why
-The first thing to ask yourself is if you need EMG data for your study. Then ask yourself again and again. If you do need it, then there is nothing to say other than So long, and thanks for all the fish. Just kidding, the following couple of sections will help. Hopefully 🤞
+The first thing to ask yourself is if you need EMG data for your study. Then ask yourself again and again. If you do need it, then there is nothing to say other than So long, and thanks for all the fish. Just kidding, the following couple of sections will help. Hopefully 🤞 well for surface EMG, anyway, for fine wire EMG, you are on your own.
 
 ## Prep
-For EMG, you have to clean the skin surface. Make sure they are free from dead skin and hair. Which means yes, you have to shave and clean the area. First, shave the area if too hairy, then exfoliate the area, and lastly clean the area with an alcohol wipe.
+For surface EMG, you have to clean the skin surface. Make sure they are free from dead skin and hair. Which means yes, you have to shave and clean the area. First, shave the area if too hairy, then exfoliate the area, and lastly clean the area with an alcohol wipe.
 
 Not everybody will allow you to do that, which means you'll end up with bad data.
 
