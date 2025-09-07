@@ -4,7 +4,7 @@
 A venture into option motion capture is a venture into madness. This is where science becomes an art, and art becomes science. It is a necessary evil in order to obtain the information we need. The guide hopefully will guide you through the mad mad world of optical motion capture.
 
 # Setup
-Hopefully, you never need to do these steps, but it is good to know.
+Hopefully, you never need to do these steps, but if you do, Godspeed.
 
 ## Position and Watch your aim
 The first step, if your cameras have not already been set up, is to place the cameras. This sets up the size of your capture volume. 
@@ -37,14 +37,18 @@ First, define a custom lab frame with a set of markers you can reliably place. O
 Then, to set the ground plane, you place markers all over the capture volume. We suggest at least 8 and space them with some at or near the 4 corners and some in the middle. Use the software's ground plane adjustment setting to ensure the markers are all above the ground plane at equal distances, i.e. the actual offset off the ground. For a 14 mm marker on a 2 mm plate, the offset is 9 mm.
 
 # Dots dots and more dots
+To track the markers, we usually use a labelling skeleton. This helps with auto-labelling the markers. 
 
 ## Predefined
+We have a pre-defined group for walking gait.
 
 # The course of squiggles never did run smooth
+The squiggle in this case is the EMG signal. Electromyography, or EMG, is a method of measuring the neuro-control of the muscles. These signals are typically used to aid in estimating the level of muscle activity. However, measuring and using these signals are ... what is the most diplomatic way to say this ... difficult.
+
 ## Asking yourself why
 ## Prep
 ## Common Placements
-# Why force plate, why ...
+# Why force plate, whhyyy ...
 ## The check
 ## The Step and step and ...
 # O Labels Labels, wherefore art thou Labels
