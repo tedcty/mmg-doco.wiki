@@ -43,7 +43,7 @@ To track the markers, we usually use a labelling skeleton. This helps with auto-
 We have a pre-defined group for walking gait.
 
 # The course of squiggles never did run smooth
-The squiggle in this case is the EMG signal. Electromyography, or EMG, is a method of measuring the neuro-control of the muscles. These signals are typically used to aid in estimating the level of muscle activity. However, measuring and using these signals are ... what is the most diplomatic way to say this ... difficult.
+The squiggle in this case is the EMG signal. Electromyography, or EMG, is a method of measuring the neuro-control of the muscles. These signals are typically used to aid in estimating the level of muscle activity. However, measuring and using these signals are ... what is the most diplomatic way to say this ... difficult. But hopefully the next few sections will make it ... well ... a little bit more doable. 
 
 ## Asking yourself why
 ## Prep
