@@ -26,7 +26,8 @@ _Some links that points to [Musculoskeletal Modelling Home](https://wiki.aucklan
 * [Don't Panic! A hitchhiker's guide to debugging your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-debugging-your-code)
 * [Don't Panic! A hitchhiker's guide to testing your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-testing-your-code)
 * [Don't Panic! A hitchhiker's guide to using Python with OpenSim](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-using-Python-with-OpenSim)
-* [Don't-Panic! A-hitchhiker's-guide-to-using-Statistical-Shape-Modelling](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-using-Statistical-Shape-Modelling)
+* [Don't-Panic! A hitchhiker's guide to using Statistical Shape Modelling](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-using-Statistical-Shape-Modelling)
+* [Don't-Panic! A Hitchhiker's Guide to Optical Motion Capture](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Optical-Motion-Capture)
 
 # Walkthroughs and Useful Information
 Ethics
