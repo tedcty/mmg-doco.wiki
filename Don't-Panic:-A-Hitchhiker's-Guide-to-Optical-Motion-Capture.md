@@ -57,6 +57,7 @@ The first thing to ask yourself is if you need EMG data for your study. Then ask
 ## Common Placements
 
 # Why force plate, whhyyy 😫...
+🎶If you see something weird in your force data, who are you going to call ... maybe your local friendly lab tech. If they are not available, then the following steps may help.
 
 ## The check
 
