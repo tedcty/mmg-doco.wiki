@@ -53,6 +53,9 @@ The squiggle in this case is the EMG signal. Electromyography, or EMG, is a meth
 The first thing to ask yourself is if you need EMG data for your study. Then ask yourself again and again. If you do need it, then there is nothing to say other than So long, and thanks for all the fish. Just kidding, the following couple of sections will help. Hopefully 🤞
 
 ## Prep
+For EMG, you have to clean the skin surface. Make sure they are free from dead skin and hair. Which means yes, you have to shave and clean the area. First, shave the area if too hairy, then exfoliate the area, and lastly clean the area with an alcohol wipe.
+
+Not everybody will allow you to do that, which means you'll end up with bad data.
 
 ## Common Placements
 
