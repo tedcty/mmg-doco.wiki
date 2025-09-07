@@ -34,7 +34,7 @@ The final step in calibration is defining the origin of the system and the groun
 
 First, define a custom lab frame with a set of markers you can reliably place. Once that is done, the system's software should then be able to use those markers to create the lab coordinate system.
 
-Then, to set the ground plane, you place markers all over the capture volume. We suggest at least 8 and space them with some at or near the 4 corners and some in the middle. Use the software's ground plane adjustment setting to ensure the markers are all above the ground plane at equal distances, i.e. the actual offset off the ground. For a 14 mm marker on a 2 mm plate, the offset is 7 mm.
+Then, to set the ground plane, you place markers all over the capture volume. We suggest at least 8 and space them with some at or near the 4 corners and some in the middle. Use the software's ground plane adjustment setting to ensure the markers are all above the ground plane at equal distances, i.e. the actual offset off the ground. For a 14 mm marker on a 2 mm plate, the offset is 9 mm.
 
 # Dots dots and more dots
 
