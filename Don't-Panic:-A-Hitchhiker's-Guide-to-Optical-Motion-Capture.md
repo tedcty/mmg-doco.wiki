@@ -1,4 +1,4 @@
-> It must be Thursday. I never could get the hang of Thursdays.
+> It must be Thursday. I never could get the hang of Thursdays. Esp. when it is mocap day.
 
 # Overview
 A venture into option motion capture is a venture into madness. This is where science becomes an art, and art becomes science. It is a necessary evil in order to obtain the information we need. The guide hopefully will guide you through the mad mad world of optical motion capture.
