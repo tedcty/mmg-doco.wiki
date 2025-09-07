@@ -56,7 +56,7 @@ The first thing to ask yourself is if you need EMG data for your study. Then ask
 
 ## Common Placements
 
-# Why force plate, whhyyy ...
+# Why force plate, whhyyy 😫...
 
 ## The check
 
