@@ -40,7 +40,9 @@ Then, to set the ground plane, you place markers all over the capture volume. We
 To track the markers, we usually use a labelling skeleton. This helps with auto-labelling the markers. 
 
 ## Predefined
-We have a pre-defined group for walking gait.
+We have a pre-defined group for walking gait. 
+> [!Note]
+> We only recommend this marker set for adult walking. Other motion the markerset might not fully track the motion.
 ![ABI Clinical Gait Marker Set](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/ABI%20Clinical%20Gait%20Marker%20Set.png)
 
 # The course of squiggles never did run smooth
