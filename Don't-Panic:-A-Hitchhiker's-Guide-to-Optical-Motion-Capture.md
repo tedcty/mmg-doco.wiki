@@ -50,11 +50,17 @@ We have a pre-defined group for walking gait.
 The squiggle in this case is the EMG signal. Electromyography, or EMG, is a method of measuring the neuro-control of the muscles. These signals are typically used to aid in estimating the level of muscle activity. However, measuring and using these signals are ... what is the most diplomatic way to say this ... difficult. But hopefully the next few sections will make it ... well ... a little bit more doable. 
 
 ## Asking yourself why
+
 ## Prep
+
 ## Common Placements
+
 # Why force plate, whhyyy ...
+
 ## The check
+
 ## The Step and step and ...
+
 # O Labels Labels, wherefore art thou Labels
 ## Click Click Clicky Click
 # Trouble Troubles 
