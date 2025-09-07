@@ -41,6 +41,7 @@ To track the markers, we usually use a labelling skeleton. This helps with auto-
 
 ## Predefined
 We have a pre-defined group for walking gait.
+![ABI Clinical Gait Marker Set](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/ABI%20Clinical%20Gait%20Marker%20Set.png)
 
 # The course of squiggles never did run smooth
 The squiggle in this case is the EMG signal. Electromyography, or EMG, is a method of measuring the neuro-control of the muscles. These signals are typically used to aid in estimating the level of muscle activity. However, measuring and using these signals are ... what is the most diplomatic way to say this ... difficult. But hopefully the next few sections will make it ... well ... a little bit more doable. 
