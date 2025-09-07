@@ -30,11 +30,11 @@ Wanding is the next step, and it helps the system determine where the cameras ar
 When target errors are reached, the next step is the scatter.
 
 ## The Scatter
-The final step in calibration is defining the origin of the system and the ground plane/ capture volume (we usually leave the volume as the default). The manuals will tell you to use their L or T frames, but in the house of thunder, this is not good enough, as placement offsets could cause large errors if you are using them to also align other equipment, like force plates.
+Scatter, run away. Nah, the final step in calibration is defining the origin of the system and the ground plane/ capture volume (we usually leave the volume as the default). The manuals will tell you to use their L or T frames, but in the house of thunder, this is not good enough, as placement offsets could cause large errors if you are using them to also align other equipment, like force plates.
 
 First, define a custom lab frame with a set of markers you can reliably place. Once that is done, the system's software should then be able to use those markers to create the lab coordinate system.
 
-Then, to set the ground plane, you place markers all over the capture volume. We suggest at least 8 and space them with some at or near the 4 corners and some in the middle. Use the software's ground plane adjustment setting to ensure the markers are all above the ground plane at equal distances, i.e. the actual offset off the ground. For a 14 mm marker on a 2 mm plate, the offset is 9 mm.
+Then, to set the ground plane, you scatter markers all over the capture volume. We suggest at least 8 and space them with some at or near the 4 corners and some in the middle. Use the software's ground plane adjustment setting to ensure the markers are all above the ground plane at equal distances, i.e. the actual offset off the ground. For a 14 mm marker on a 2 mm plate, the offset is 9 mm.
 
 # Dots dots and more dots
 To track the markers, we usually use a labelling skeleton. This helps with auto-labelling the markers. 
@@ -42,7 +42,7 @@ To track the markers, we usually use a labelling skeleton. This helps with auto-
 ## Predefined
 We have a pre-defined group for walking gait. 
 > [!Note]
-> We only recommend this marker set for adult walking. Other motion the markerset might not fully track the motion.
+> We only recommend this marker set for adult walking. Other motions, this markerset might not fully track the motion.
 
 ![ABI Clinical Gait Marker Set](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/ABI%20Clinical%20Gait%20Marker%20Set.png)
 
