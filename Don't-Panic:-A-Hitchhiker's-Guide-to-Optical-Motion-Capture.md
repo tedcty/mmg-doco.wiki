@@ -39,7 +39,7 @@ Then, to set the ground plane, you place markers all over the capture volume. We
 # Dots dots and more dots
 
 ## Predefined
-## DIY but why
+
 # The course of squiggles never did run smooth
 ## Asking yourself why
 ## Prep
