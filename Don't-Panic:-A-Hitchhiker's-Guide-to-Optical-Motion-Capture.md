@@ -25,10 +25,19 @@ After removing all the reflections you can, you can use the application's maskin
 
 If you have done all you can and no more reflection is present, you can move on to the next step: the dance.
 ## The Dance
-Wanding is the next step, and it helps the system determine where the cameras are relative to each other and aids in taking into account camera distortion. This involves dancing through the capture with a wand, moving it in fluid motion at varying speeds. Once the system collects enough samples and reconstructs the camera's position, you will get the errors tracking each camera. Depending on the capture volume, you should aim for rms errors less than 0.3 mm.
+Wanding is the next step, and it helps the system determine where the cameras are relative to each other and aids in taking into account camera distortion. This involves dancing through the capture with a wand, moving it in fluid motion at varying speeds. Once the system collects enough samples and reconstructs the camera's position, you will get the errors tracking each camera. Depending on the capture volume, for gait, you should aim for rms errors less than 0.3 mm. If the target errors are not achieved, you will have to dance again.
+
+When target errors are reached, the next step is the scatter.
 
 ## The Scatter
-# Poka Dots
+The final step in calibration is defining the origin of the system and the ground plane/ capture volume (we usually leave the volume as the default). The manuals will tell you to use their L or T frames, but in the house of thunder, this is not good enough, as placement offsets could cause large errors if you are using them to also align other equipment, like force plates.
+
+First, define a custom lab frame with a set of markers you can reliably place. Once that is done, the system's software should then be able to use those markers to create the lab coordinate system.
+
+Then, to set the ground plane, you place markers all over the capture volume. We suggest at least 8 and space them with some at or near the 4 corners and some in the middle. Use the software's ground plane adjustment setting to ensure the markers are all above the ground plane at equal distances, i.e. the actual offset off the ground. For a 14 mm marker on a 2 mm plate, the offset is 7 mm.
+
+# Dots dots and more dots
+
 ## Predefined
 ## DIY but why
 # The course of squiggles never did run smooth
@@ -42,7 +51,7 @@ Wanding is the next step, and it helps the system determine where the cameras ar
 ## Click Click Clicky Click
 # Trouble Troubles 
 ## Cannot read TRC file from Nexus in other programs
-If you have the MMG's ptb package installed, you can try running the following python script:
+If you have the MMG's ptb package installed, you can try running the following Python script:
 ```Python
 from ptb.util.io.helper import StorageIO
 from ptb.util.io.mocap.file_formats import TRC
