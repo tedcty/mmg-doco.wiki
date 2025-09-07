@@ -1,7 +1,7 @@
 > It must be Thursday. I never could get the hang of Thursdays.
 
 # Overview
-A venture into motion capture is a venture into madness. Science becomes an art, and art is portrayed as science. It is a necessary evil in order to obtain the information we need. The guide hopefully will guide you through the mad mad world of optical motion capture.
+A venture into option motion capture is a venture into madness. This is where science becomes an art, and art becomes science. It is a necessary evil in order to obtain the information we need. The guide hopefully will guide you through the mad mad world of optical motion capture.
 
 # Setup
 Hopefully, you never need to do these steps, but it is good to know.
