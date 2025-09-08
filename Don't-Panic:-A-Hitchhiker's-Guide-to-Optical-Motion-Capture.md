@@ -75,7 +75,8 @@ For the lower limb
 Maximum voluntary contraction (MVC) is used to scale the collected EMG signals.
 ![mvc](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/MVC.png)
 
-If the participant could not do the the MVC movements, then you have to get the participant move as fast as possible. Then use that to scale EMG signals.
+> [!note]
+> If the participant could not do the the MVC movements, then you have to get the participant move as fast as possible. Then use that to scale EMG signals.
 
 # Why force plate, whhyyy 😫...
 🎶If you see something weird in your force data, who are you going to call ... maybe your local friendly lab tech. If they are not available, then the following steps may help.
