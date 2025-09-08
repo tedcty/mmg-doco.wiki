@@ -100,13 +100,20 @@ If the force plates seem to be acting up ,then try to see what is wrong:
     <br>
     ![alt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-09%20103927.png)
     <br>
-    Then, using some maths\, you can work out where the tip is and compare that to the record data.
+    Then, using some maths\, you can work out where the tip is and compare that to the record data:
 
     $$ x(i) = a_xi + b_x, \ y(i) = a_yi + b_y, \ z(i) = a_zi + b_z, where \ i = 0, 1, 2 $$
 
     $$ Δx = x(2) − x(0), \ Δy = y(2) − y(0), \ Δz = z(2) − z(0) $$
     
     $$ v = {\left\lbrack \matrix{Δx \cr Δy \cr Δz} \right\rbrack} $$
+
+    $$ nv = {\\frac{v}{||v||}}$$
+
+
+    If stick mid point is p_mid and lenght of the stick is L then the tip is:
+
+    $$ point_{tip} = point_{mid} + L*nv $$
     
     
     
