@@ -124,9 +124,9 @@ $$ COP_x = - {\\frac{M_y}{F_z}} $$
 $$ COP_y = - {\\frac{M_x}{F_z}} $$
 
 <br>
-    If c_plate is the transformation for aligning the force plate to the lab coordinate frame:
+    If R is the rotation and t is the translate transformation for aligning the force plate to the lab coordinate frame:
 
-$$ COP_{global} = {\left\lbrack \matrix{ COP_x \cr COP_y \cr 0} \right\rbrack} + C_{plate} $$
+$$ COP_{global} = R*{\left\lbrack \matrix{ COP_x \cr COP_y \cr 0} \right\rbrack} + t $$
 
 # O Labels Labels, wherefore art thou Labels
 ## Click Click Clicky Click
