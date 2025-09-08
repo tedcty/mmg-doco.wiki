@@ -71,6 +71,8 @@ For the lower limb
 |Quadriceps Femoris: vastus lateralis|Electrodes need to be placed at 2/3 on the line from the anterior spina iliaca superior to the lateral side of the patella.|In the direction of the muscle fibres.|Sitting on a table with the knees in slight flexion and the upper body slightly bend backward.|
 |Gluteus Maximus|The electrodes need to be placed at 50% on the line between the sacral vertebrae and the greater trochanter. This position corresponds with the greatest prominence of the middle of the buttocks well above the visible bulge of the greater trochanter.|In the direction of the line from the posterior superior iliac spine to the middle of the posterior aspect of the thigh.|Prone position, lying down on a table.|
 
+## MVC
+![mvc](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/MVC.png)
 
 # Why force plate, whhyyy 😫...
 🎶If you see something weird in your force data, who are you going to call ... maybe your local friendly lab tech. If they are not available, then the following steps may help.
