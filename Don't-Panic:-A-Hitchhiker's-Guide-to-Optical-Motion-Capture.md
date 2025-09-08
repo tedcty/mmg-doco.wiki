@@ -89,6 +89,11 @@ Maximum voluntary contraction (MVC) is used to scale the collected EMG signals.
 
 ## The Steps and steps and ...
 and steps and steps .... sorry got caught in loop. Where was I, ah yes, checking the errors in the hardware (force plates). 
+If the force plates seem to be acting up ,then try to see what is wrong:
+
+1. Check if the force plate is reading the force right by putting a known weight
+2. If it is a reading right, then check the location with a pokie stick
+    ![alt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-09%20103554.png)
 
 # O Labels Labels, wherefore art thou Labels
 ## Click Click Clicky Click
