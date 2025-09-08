@@ -59,6 +59,19 @@ Not everybody will allow you to do that, which means you'll end up with bad data
 
 ## Common Placements
 
+For the lower limb
+|Muscle|Location|Orientation|Posture|
+|---|---|---|---|
+|Tibialis Anterior|The electrodes need to be placed at 1/3 on the line between the tip of the fibula and the tip of the medial malleolus.|In the direction of the line between the tip of the fibula and the tip of the medial malleolus.|Supine or sitting.|
+|Soleus|The electrodes need to be placed at 2/3 of the line between the medial condylis of the femur to the medial malleolus.|In the direction of the line between the medial condylis to the medial malleolus.|Sitting with the knee approximately 90 degrees flexed and the heel / foot of the investigated leg on the floor.|
+|Gastrocnemius Medialis|Electrodes need to be placed on the most prominent bulge of the muscle.|In the direction of the leg|Lying on the belly with the face down, the knee extended and the foot projecting over the end of the table|
+|Biceps femoris (Long head and short head)|The electrodes need to be placed at 50% on the line between the ischial tuberosity and the lateral epicondyle of the tibia|In the direction of the line between the ischial tuberosity and the lateral epicondyle of the tibia.|Lying on the belly with the face down with the thigh down on the table and the knees flexed (to less than 90 degrees) with the thigh in slight lateral rotation and the leg in slight lateral rotation with respect to the thigh.|
+|Semitendinosus|Electrodes need to be placed at 50% on the line between the ischial tuberosity and the medial epycondyle of the tibia.|In the direction of the line between the ischial tuberosity and the medial epycondyle of the tibia|Lying on the belly with the face down and the thigh held down on the table, in medial rotation, and the leg medially rotated with respect to the thigh. The knee needs to be flexed to less than 90 degrees.|
+|Quadriceps Femoris: rectus femoris|The electrodes need to be placed at 50% on the line from the anterior spina iliaca superior to the superior part of the patella|In the direction of the line from the anterior spina iliaca superior to the superior part of the patella.|Sitting on a table with the knees in slight flexion and the upper body slightly bend backward.|
+|Quadriceps Femoris: vastus lateralis|Electrodes need to be placed at 2/3 on the line from the anterior spina iliaca superior to the lateral side of the patella.|In the direction of the muscle fibres.|Sitting on a table with the knees in slight flexion and the upper body slightly bend backward.|
+|Gluteus Maximus|The electrodes need to be placed at 50% on the line between the sacral vertebrae and the greater trochanter. This position corresponds with the greatest prominence of the middle of the buttocks well above the visible bulge of the greater trochanter.|In the direction of the line from the posterior superior iliac spine to the middle of the posterior aspect of the thigh.|Prone position, lying down on a table.|
+
+
 # Why force plate, whhyyy 😫...
 🎶If you see something weird in your force data, who are you going to call ... maybe your local friendly lab tech. If they are not available, then the following steps may help.
 
