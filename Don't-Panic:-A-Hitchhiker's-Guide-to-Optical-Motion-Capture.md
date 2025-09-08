@@ -53,7 +53,7 @@ The squiggle in this case is the EMG signal. Electromyography, or EMG, is a meth
 The first thing to ask yourself is if you need EMG data for your study. Then ask yourself again and again. If you do need it, then there is nothing to say other than 🎶So long, and thanks for all the fish🎶. Just kidding, the following couple of sections will help. Hopefully 🤞 well for surface EMG, anyway, for fine wire EMG, you are on your own.
 
 ## Prep
-For surface EMG, you have to clean the skin surface. Make sure they are free from dead skin and hair. Which means yes, you have to shave and clean the area. First, shave the area if too hairy, then exfoliate the area, and lastly clean the area with an alcohol wipe.
+For surface EMG, you have to clean the skin surface. Make sure they are free from dead skin and hair. Which means yes, you have beautify the area. First, shave the area if too hairy, then exfoliate with a scrub (do not use liquid exfoliant), and lastly clean the area with an alcohol wipe.
 
 Not everybody will allow you to do that, which means you'll end up with bad data.
 
@@ -129,6 +129,7 @@ $$ COP_y = - {\\frac{M_x}{F_z}} $$
 $$ COP_{global} = R*{\left\lbrack \matrix{ COP_x \cr COP_y \cr 0} \right\rbrack} + t $$
 
 # O Labels Labels, wherefore art thou Labels
+Labels can go missing from time to time to time to time .... when that happens you have to re-track the data and re-label
 ## Click Click Clicky Click
 # Trouble Troubles 
 ## Cannot read TRC file from Nexus in other programs
