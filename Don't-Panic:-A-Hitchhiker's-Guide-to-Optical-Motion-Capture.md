@@ -115,7 +115,13 @@ If the force plates seem to be acting up ,then try to see what is wrong:
 
     $$ point_{tip} = point_{mid} + L*nv $$
     
-    
+3. If the points do not match i.e. the RMSE is high (> 5 mm), then you need to check the force and moment data. To do this, you need to recalculate the centre of pressure.
+    <br>
+    $$ nv = {\\frac{v}{||v||}}$$
+
+    $$ COP_x = - {\\frac{M_y}{F_z}} $$
+
+    $$ COP_y = - {\\frac{M_x}{F_z}} $$
     
 
 # O Labels Labels, wherefore art thou Labels
