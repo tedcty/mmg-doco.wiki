@@ -99,7 +99,6 @@ If the force plates seem to be acting up ,then try to see what is wrong:
     You should always poke in a grid, like so ...
     <br>
     ![grid](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-09%20103927.png)
-    ![grid](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-09%20103927.png)
     <br>
     Then, using some maths\, you can work out where the tip is and compare that to the record data:
 
