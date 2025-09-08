@@ -126,7 +126,7 @@ $$ COP_y = - {\\frac{M_x}{F_z}} $$
 <br>
     If R is the rotation and t is the translate transformation for aligning the force plate to the lab coordinate frame:
 
-$$ COP_{global} = R*{\left\lbrack \matrix{ COP_x \cr COP_y \cr 0} \right\rbrack} + t $$
+$$ COP_{global} = R\times{\left\lbrack \matrix{ COP_x \cr COP_y \cr 0} \right\rbrack} + t $$
 
 # O Labels Labels, wherefore art thou Labels
 Labels can go missing from time to time to time to time .... when that happens you have to re-track the data and re-label
