@@ -82,8 +82,13 @@ Maximum voluntary contraction (MVC) is used to scale the collected EMG signals.
 🎶If you see something weird in your force data, who are you going to call ... maybe your local friendly lab tech. If they are not available, then the following steps may help.
 
 ## The check
+1. The first thing to check is always the data, whether you have matching force plate data with the motion. You may have to check the raw data in case the files are missed labelled.
+2. You should also check the strikes on the plates whether the strikes are clean i.e. only one foot per force plate and no cross plate strikes.
+3. If check 1,2 looks good then check the motion capture/ opensim pipeline to see if everything is done correctly.
+4. If it is still weird then it maybe the hardware. In this case you are in trouble. But before asking yourself “Would it save you a lot of time if I just gave up and went mad now?” there is a few more steps and steps and steps ....
 
-## The Step and step and ...
+## The Steps and steps and ...
+and steps and steps .... sorry got caught in loop. Where was I, ah yes, checking the errors in the hardware (force plates). 
 
 # O Labels Labels, wherefore art thou Labels
 ## Click Click Clicky Click
