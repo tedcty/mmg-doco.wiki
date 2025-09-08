@@ -64,5 +64,41 @@ There are a lot of differences between Matlab and Python beside the fact that Py
 4. There are other data structures in Python like dictionary
 5. You don't need to put a semi-colon at the end of your statement in Python
 6. In Python, white-space matters. Python use these white-spaces to define the scope of your code. Matlab use the "end" key word i.e. in the end of loops while Python does not.
+7. Python have functions and methods. Functions are similar to Matlab functions, the way they work is the same, the way it is call is the the same but the way they are defined is a bit different.
 
-Python have functions and methods. Functions are similar to Matlab functions, the way they work is the same, the way it is call is the the same but the way they are defined is a bit different.
+    Matlab
+    ```Matlab
+    function output = myfunc(arg)
+      ...
+    ```
+
+    Python
+    ```Python
+    def myfunc(arg):
+        output  = 1
+        return output
+    ```
+    
+    Methods on the other hand is also associated with an object:
+    ```Python
+    class MyObj(object):
+ 
+        def myfunc(self, arg):
+ 
+            output = 1
+ 
+            return output
+    ```
+
+    To call a method you have to do this if it is not in a class or package:
+
+    ```Python
+    result = myfunc(0)
+    ```
+
+    To call a method you have to do this if it is in a class:
+    ```Python
+    myobj = MyObj()
+    ret = myobj.myfunc(0)
+    ```
+
