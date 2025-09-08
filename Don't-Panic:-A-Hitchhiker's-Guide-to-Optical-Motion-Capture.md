@@ -4,7 +4,7 @@
 A venture into option motion capture is a venture into madness. This is where science becomes an art, and art becomes science. It is a necessary evil in order to obtain the information we need. The guide hopefully will guide you through the mad mad world of optical motion capture.
 
 # Setup
-Hopefully, you never need to do these steps, but if you do, Godspeed.
+Hopefully, you never need to do these steps, but if you do, Godspeed 🫡.
 
 ## Position and Watch your aim
 The first step, if your cameras have not already been set up, is to place the cameras. This sets up the size of your capture volume. 
