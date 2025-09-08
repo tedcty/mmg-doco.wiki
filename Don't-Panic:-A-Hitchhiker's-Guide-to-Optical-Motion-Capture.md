@@ -92,8 +92,24 @@ and steps and steps .... sorry got caught in loop. Where was I, ah yes, checking
 If the force plates seem to be acting up ,then try to see what is wrong:
 
 1. Check if the force plate is reading the force right by putting a known weight
-2. If it is a reading right, then check the location with a pokie stick
+2. If it is a reading right, then check the location with a pokie stick.
+    <br>
     ![alt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-09%20103554.png)
+    <br>
+    You should always poke in a grid, like so ...
+    <br>
+    ![alt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-09-09%20103927.png)
+    <br>
+    Then, using some maths\, you can work out where the tip is and compare that to the record data.
+
+    $$ x(i) = a_xi + b_x, \ y(i) = a_yi + b_y, \ z(i) = a_zi + b_z, where \ i = 0, 1, 2 $$
+
+    $$ Δx = x(2) − x(0), \ Δy = y(2) − y(0), \ Δz = z(2) − z(0) $$
+    
+    $$ v = {\left\lbrack \matrix{Δx \cr Δy \cr Δz} \right\rbrack} $$
+    
+    
+    
 
 # O Labels Labels, wherefore art thou Labels
 ## Click Click Clicky Click
