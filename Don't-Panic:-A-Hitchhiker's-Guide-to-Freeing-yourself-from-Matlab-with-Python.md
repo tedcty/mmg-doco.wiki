@@ -102,3 +102,63 @@ There are a lot of differences between Matlab and Python beside the fact that Py
     ret = myobj.myfunc(0)
     ```
 
+8. To plot graphs in python use matplotlib
+
+    ```Python
+    import matplotlib.pyplot as plt
+    from faze2.part1.model.gait import SpatioTemporal
+ 
+    ipu = SpatioTemporal()
+    csvio = csv_IO("../matlab/Faze2/Overground_walking_acc_smoot.csv")
+    data_acc = csvio.read()
+    data_acc = [[float(data_acc[i][j]) for j in range(3, 4)] for i in range(0, len(data_acc))]
+    x = np.array(data_acc[50:][:])
+    x = np.squeeze(np.transpose(x))
+    peaks = ipu.__search_for_maxs__(x)
+ 
+    plt.plot(x)
+    plt.plot(peaks, x[peaks], "x")
+    plt.show()
+    ```
+    
+    **Matplotlib Output:**
+    ![plot](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/CaptureMatplotlib.PNG)
+    
+9. Multiplying Matrix
+
+    ```Python
+    import numpy as np
+ 
+
+    a = np.array([[3, 2, 1], [1, 2, 4], [2, 1, 3]])
+    b = np.array([[1, 2, 3], [3, 2, 1], [2, 1, 3]])
+    c = np.dot(a, b)
+    print(c)
+    ```
+
+    **Terminal Output:**
+    ```Bash
+    [[11 11 14]
+     [15 10 17]
+     [11  9 16]]
+    ```
+
+Other helpful methods:
+
+1. To find out what is your current working dir:
+
+    ```Python
+    import os
+ 
+    cwd = os.getcwd()
+    ```
+
+2. To find out what the real path of your relative path:
+
+    ```Python
+    import os
+
+    dir_path = os.path.realpath("../../../../matlab/Faze2/Overground_walking_acc_smoot.csv")
+    ```
+    
+
