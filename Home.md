@@ -21,6 +21,9 @@ _Some links that points to [Musculoskeletal Modelling Home](https://wiki.aucklan
 * [Gias3](https://github.com/musculoskeletal/gias3) - A Python library for tools used in musculoskeletal modelling. Includes tools for parametric meshing, registration, image analysis, and statistical shape modelling.
 
 # Don't Panic!
+The following are the don't painic series, where we try to help you navigate things from coding to shape modelling.
+
+
 * [Don't Panic! A Hitchhiker's Guide to Freeing Yourself from Matlab with Python](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-Hitchhiker's-Guide-to-Freeing-yourself-from-Matlab-with-Python)
 * [Don't Panic! A Hitchhiker's Guide to Backing Up Your Code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-backing-up-your-code)
 * [Don't Panic! A hitchhiker's guide to debugging your code](https://github.com/tedcty/mmg-doco/wiki/Don't-Panic:-A-hitchhiker's-guide-to-debugging-your-code)
