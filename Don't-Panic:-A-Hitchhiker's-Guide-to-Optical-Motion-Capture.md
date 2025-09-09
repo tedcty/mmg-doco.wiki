@@ -129,8 +129,11 @@ $$ COP_y = - {\\frac{M_x}{F_z}} $$
 $$ COP_{global} = R\times{\left\lbrack \matrix{ COP_x \cr COP_y \cr 0} \right\rbrack} + t $$
 
 # O Labels Labels, wherefore art thou Labels
-Labels can go missing from time to time to time to time .... when that happens you have to re-track the data and re-label
+Labels can go missing from time to time to time to time .... when that happens you have to re-track the data and re-label so find youself a good series of podcast (like [ologies](https://open.spotify.com/show/5nvRkVMH58SelKZYZFZx1S) by alie ward) and a comfy chair because this will take a while.
+
 ## Click Click Clicky Click
+The very basic way of labeling is to click, click and click on the markers an set the labels manually.
+
 # Trouble Troubles 
 ## Cannot read TRC file from Nexus in other programs
 If you have the MMG's ptb package installed, you can try running the following Python script:
