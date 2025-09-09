@@ -12,6 +12,8 @@ For coding in python like matlab you will need (the bare minimum):
 5. pandas 
 6. A text editor i.e. notepad++ or an IDE i.e. pycharm or vscode
 
+You can find the basic syntax here: [[text](https://www.tutorialspoint.com/python/python_basic_syntax.htm)](https://www.tutorialspoint.com/python/python_basic_syntax.htm)
+
 To make things easier, the following software packages will help manage and develop your scripts/programs:
 
 1. Anaconda Distribution
