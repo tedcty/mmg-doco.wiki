@@ -199,3 +199,21 @@ if __name__ == "__main__":
     osm_model = OsimHelper("scaled_gait2392.osim")
     osm_model.export_marker_data_from_motion(r"walk08_IK.mot")
 ```
+
+## Turning on and off markers for IK
+In the OpenSim IK tool, you can turn off markers you don't have or are missing. 
+
+```Python
+from opensim import InverseKinematicsTool
+
+if __name__ == "__main__":
+    ik_template = "IK_Setup.xml"
+    marker_name = "Sternum"    # Marker to Turn off or on
+    enable = False    # False for off
+    ik_tool = InverseKinematicsTool(ik_template)
+    ikset = ik_tool.get_IKTaskSet()
+    k = {i.getName(): i for i in ikset}
+    k[marker_name].setApply(enable)
+
+```
+
