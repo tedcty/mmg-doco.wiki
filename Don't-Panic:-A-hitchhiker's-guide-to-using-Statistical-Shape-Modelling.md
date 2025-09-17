@@ -278,7 +278,7 @@ gias-trainpcashapemodel pca_list.txt -n 9 -r 0 1 2 -o shape_model/femur --plot_p
 In the command above
 
 ```Bash
-    pca_input.txt
+    pca_list.txt
 ```
 Defines the file containing the list of aligned meshes to process.
 
