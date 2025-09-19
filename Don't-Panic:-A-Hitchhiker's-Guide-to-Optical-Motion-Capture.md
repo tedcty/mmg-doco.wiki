@@ -24,7 +24,7 @@ If there is still reflection present, then you will check if the clothing or oth
 After removing all the reflections you can, you can use the application's masking tool to remove the rest.
 
 If you have done all you can and no more reflection is present, you can move on to the next step: the dance.
-## The Dance
+## The Wand Dance
 Wanding is the next step, and it helps the system determine where the cameras are relative to each other and aids in taking into account camera distortion. This involves dancing through the capture with a wand, moving it in fluid motion at varying speeds. Once the system collects enough samples and reconstructs the camera's position, you will get the errors tracking each camera. Depending on the capture volume, for gait, you should aim for rms errors less than 0.3 mm. If the target errors are not achieved, you will have to dance again.
 
 When target errors are reached, the next step is the scatter.
