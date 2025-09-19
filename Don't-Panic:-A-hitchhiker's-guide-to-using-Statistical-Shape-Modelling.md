@@ -1,7 +1,7 @@
 > “The Ultimate Answer to Life, The Universe and Everything is ....."
 
 # Overview
-GIAS is friend not food, wait wrong movie. The following is a guide to setting up GIAS and example on how to use it for statistical shape modelling. This could be useful if you find yourself making spaghetti instead of a SSM.
+GIAS is friend not food, oh wait, sorry, wrong story. The following is a guide to setting up GIAS and example on how to use it for statistical shape modelling. This could be useful if you find yourself making spaghetti instead of a SSM.
 
 > [!NOTE]
 > <br>
