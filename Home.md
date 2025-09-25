@@ -117,6 +117,7 @@ Writing
 
 # Other Useful Repositories
 * [libmotioncapture for interfacing with mocap systems](https://github.com/IMRCLab/libmotioncapture)
+* [Extracting a 'skeleton' from a mesh](https://github.com/navis-org/skeletor)
 
 # Useful Links
 * [Opensim](http://opensim.stanford.edu/)
