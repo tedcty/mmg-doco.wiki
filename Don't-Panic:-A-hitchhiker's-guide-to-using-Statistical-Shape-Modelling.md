@@ -391,5 +391,7 @@ As the application runs, you will see some results printed in the command prompt
 In the 3-D visualiser, selecting “target”, “mean”, and “mean morphed” and clicking update will show the target partial surface, the mean mesh, and the registered mean mesh, respectively. You can see that the target surface is missing most of the femoral shaft. The registered mean mesh is fitted to the proximal, distal, and the mid-shaft. There are some obvious errors on the femoral head and the mid-shaft, mainly due to the very small training set of the shape model. For an analysis of the accuracy of shape model reconstruction of partial data, see [this paper](http://www.tandfonline.com/doi/abs/10.1080/10255842.2016.1263301).
 
 
-
+# New Visualiser for GIAS3 SSM Models
+![alt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-10-13%20160433.png)
+MMG is please to annouce, there is a new visualiser developed for GIAS3 to visualise the resulting SSM ... the [ssm_viewer_alpha](https://github.com/tedcty/ssm_viewer/releases/tag/v0.0.1-alpha) (We do need to think of a better name for this viewer)
  
