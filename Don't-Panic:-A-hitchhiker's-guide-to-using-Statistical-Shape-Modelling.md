@@ -393,5 +393,5 @@ In the 3-D visualiser, selecting “target”, “mean”, and “mean morphed�
 
 # New Visualiser for GIAS3 SSM Models
 ![alt](https://github.com/tedcty/mmg-doco/blob/main/Resources/Images/Screenshot%202025-10-20%20093206(ssm_viewer_beta_0.1.0).png)
-MMG is please to annouce, there is a new visualiser developed for GIAS3 to visualise the resulting SSM ... the [ssm_viewer_beta](https://github.com/tedcty/ssm_viewer/releases/tag/v0.1.0-beta) (We do need to think of a better name for this viewer)
+MMG is please to annouce, there is a new visualiser developed for GIAS3 to visualise the resulting SSM ... the [ssm_viewer_beta](https://github.com/tedcty/ssm_viewer/releases/) (We do need to think of a better name for this viewer)
  
