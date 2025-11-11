@@ -131,5 +131,5 @@ Writing
 * [ROS](https://www.ros.org/)
 * [Arduino](https://www.arduino.cc/reference/en/)
 * [Markdown - basic-syntax](https://www.markdownguide.org/basic-syntax/)
-* [pyfebio API for scripting with FEBio](https://github.com/febiosoftware/pyfebio)
+* [pyfebio API for python scripting with FEBio](https://github.com/febiosoftware/pyfebio)
 
