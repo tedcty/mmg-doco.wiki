@@ -89,7 +89,7 @@ Now you are ready to install Gias3
 
 ## Installing GIAS3
 
-First, install a specific Pydicom versio;n otherwise Gias3 will not work properly
+First, install a specific Pydicom version otherwise Gias3 will not work properly
 
 ```Bash
 python -m pip install pydicom==2.4.4
