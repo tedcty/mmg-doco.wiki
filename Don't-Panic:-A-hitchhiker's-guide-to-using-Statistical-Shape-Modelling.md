@@ -194,6 +194,9 @@ python install.py
 ```
 
 # Shape Modelling using GIAS in the command prompt/ terminal
+
+Example data can be found here: [Gias3 femur data](https://github.com/tedcty/mmg-doco/tree/main/Resources/Gias3/data)
+
 There are four key commands:
 1. **gias-rbfreg**: Non-rigid registration of a reference mesh to all training meshes using RBF
 2. **gias-rigidreg**: Rigid-body registration to align all fitted meshes to the reference mesh using ICP
